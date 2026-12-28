@@ -1,0 +1,2348 @@
+[FateHUD]
+None =
+
+;---A---
+HUDButtonA=<Font Face='$ControllerFont' Size='30'>A</Font>
+HUDButtonT=<Font Face='$ControllerFont' Size='30'>T</Font>
+;--- A (with controller) / Enter (with keyboard) ---
+HUDButtonS=<Font Face='$ControllerFont' Size='30'>S</Font>
+;---B---
+HUDButtonB=<Font Face='$ControllerFont' Size='30'>B</Font>
+;---LB---
+HUDButtonC=<Font Face='$ControllerFont' Size='30'>C</Font>
+;---RB---
+HUDButtonD=<Font Face='$ControllerFont' Size='30'>D</Font>
+;---LT---
+HUDButtonE=<Font Face='$ControllerFont' Size='30'>E</Font>
+;---RT---
+HUDButtonF=<Font Face='$ControllerFont' Size='30'>F</Font>
+;---BACK---
+HUDButtonG=<Font Face='$ControllerFont' Size='30'>G</Font>
+;---START---
+HUDButtonH=<Font Face='$ControllerFont' Size='30'>H</Font>
+;---LS UP---
+HUDButtonI=<Font Face='$ControllerFont' Size='30'>I</Font>
+;---LS DOWN---
+HUDButtonJ=<Font Face='$ControllerFont' Size='30'>J</Font>
+;---LS---
+HUDButtonK=<Font Face='$ControllerFont' Size='30'>K</Font>
+;---RS---
+HUDButtonL=<Font Face='$ControllerFont' Size='30'>L</Font>
+;---LS LEFT---
+HUDButtonM=<Font Face='$ControllerFont' Size='30'>M</Font>
+;---LS RIGHT---
+HUDButtonN=<Font Face='$ControllerFont' Size='30'>N</Font>
+;---L3---
+HUDButtonO=<Font Face='$ControllerFont' Size='30'>O</Font>
+;---R3---
+HUDButtonP=<Font Face='$ControllerFont' Size='30'>P</Font>
+;---Enter---
+HUDButtonQ=<Font Face='$ControllerFont' Size='30'>Q</Font>
+HUDButtonX=<Font Face='$ControllerFont' Size='30'>X</Font>
+HUDButtonY=<Font Face='$ControllerFont' Size='30'>Y</Font>
+HUDButton1=<Font Face='$ControllerFont' Size='30'>1</Font>
+HUDButton2=<Font Face='$ControllerFont' Size='30'>2</Font>
+HUDButton3=<Font Face='$ControllerFont' Size='30'>3</Font>
+HUDButton4=<Font Face='$ControllerFont' Size='30'>4</Font>
+											 
+;---BIG VERSIONS							 
+HUDButtonBigD=<Font Face='$ControllerFont' Size='45'>D</Font>
+HUDButtonBigM=<Font Face='$ControllerFont' Size='45'>M</Font>
+HUDButtonBigN=<Font Face='$ControllerFont' Size='45'>N</Font>
+HUDButtonBigI=<Font Face='$ControllerFont' Size='45'>I</Font>
+HUDButtonBigJ=<Font Face='$ControllerFont' Size='45'>J</Font>
+HUDButtonBigX=<Font Face='$ControllerFont' Size='45'>X</Font>
+HUDButtonBigY=<Font Face='$ControllerFont' Size='45'>Y</Font>
+HUDButtonBigA=<Font Face='$ControllerFont' Size='45'>A</Font>
+HUDButtonBigB=<Font Face='$ControllerFont' Size='45'>B</Font>
+HUDButtonBigC=<Font Face='$ControllerFont' Size='45'>C</Font>
+
+[SkipMovieText]
+MovieInputDetectedPreButton=
+MovieInputDetectedPostButton=Skip
+
+[FateHUDArea]
+TestArea=Ghostville
+ep02_StreetScene=Street Murder Investigation
+ep02_Apartment=Apartment Building
+
+[FateHUDAreaDesc]
+TestArea=Where the ghosts hang out and stuffs...
+ep02_Apartment=
+;---REMOVED FOR VS2---Apartment building in Old Salem---
+ep02_StreetScene=
+;---REMOVED FOR VS2---Crime Scene on the Streets of Old Salem---
+
+[FateHUDTutorial]
+TestTutorial=Press a to do a really cool thing...
+
+[FateHUDMoviePlayer]
+OpenCollectibleMessage=<Strings:FateGame.FateHUD.HUDButtonG> Information
+OpenClueMessage=<Strings:FateGame.FateHUD.HUDButtonG> Information
+OpenUpgradeMessage=<Strings:FateGame.FateHUD.HUDButtonG> Information
+UpgradePrefix=Upgrade
+UpgradeLevelPrefix=LVL.
+CollectibleCompleteSuffix=Found
+ScoreSuffix= XP
+MultiplierSuffix= Bonus
+ClueHeaderText=New clue
+OpenGhostStoryMessage=<Strings:FateGame.FateHUD.HUDButtonG> to View Story
+GhostStoryCompletedText=Completed
+GhostStoryNonCompletePrefix=Need
+GhostStoryNonCompletePostfix=More to Uncover the Story
+GameplayObjectiveHeader=New Objective
+GameplayObjectiveCompleteHeader=Objective Complete
+SideObjectiveHeader=Side Case
+SideObjectiveCompleteHeader= Side Case Complete
+
+[FateUI]
+ConfirmationOK=Press Any Button to Continue
+ConfirmationAccept=OK
+ConfirmationCancel=Back
+RestartCheckConfirmationTitle=Restart to Checkpoint
+RestartCheckConfirmationMsg=Are you sure you want to restart to checkpoint? Any unsaved progress will be lost.
+RestartLevelConfirmationTitle=Restart Level
+RestartLevelConfirmationMsg=Are you sure you want to restart the level? Any unsaved progress will be lost.
+QuitGameConfirmationTitle=Quit to Main Menu
+QuitGameConfirmationMsg=Are you sure you want to exit the game? Any unsaved progress will be lost.
+ObjectiveAccept=<Strings:FateGame.FateHUD.HUDButtonA> Accept
+ContinuePrompt=<Strings:FateGame.FateHUD.HUDButtonA> Continue
+ContinuePromptJournal=<Strings:FateGame.FateHUD.HUDButtonS> Continue
+CheckpointMessage=Checkpoint
+
+[FateUIMoviePlayerBase]
+ResolutionSeparator=x
+
+[FateUIScene_MiniGameBase]
+EmptyAnswerText=?
+
+[FateUIScene_Examine]
+HelpText=Which are the most relevant words?
+
+[FateUIScene_DeductInfluenceBase]
+InsufficientCluesHelp=I don't have the right clue to answer this yet.
+
+[FateUIScene_Deduct]
+HelpText=Which are the most relevant clues?
+
+[FateUIScene_Influence]
+HelpText=Which is the most relevant clue?
+
+[FateUIScene_SelfInfluence]
+HelpText=Which is the most relevant clue?
+
+[FateUIScene_Peek]
+HelpText=What's the most relevant information?
+
+[FateUIScene_Touch]
+HelpText=What is the most relevant object?
+
+[FateUIScene_Journal]
+UndiscoveredCategoryTitle=Locked
+UndiscoveredContentTitle=Locked
+NewContentTitle=New
+ActiveContentHelper=<Strings:FateGame.FateHUD.HUDButtonA> View
+UpgradeUnlockedInKismetTitle=Story
+
+[FateScreenMarkerObjectives]
+MarkerMovement=Moving
+MarkerIdle=Waiting
+MarkerDistracted=Distracted
+
+[FateJournalTitles]
+SideQuest=Cold Cases
+JuliaDiary=Julia's Thoughts
+BellKiller=Info About My Killer
+HistoricalMarker=Salem's History
+WitchTrial=Witch Trials History
+GhostGraffiti=Ghost Girl's Messages
+Ronan=My Life
+Rex=Rex's Thoughts
+Baxter=Truth About Baxter
+Cassandra=Profiler's Memories
+GhostStory=Ghost Stories
+Upgrade=Ghost Abilities
+
+[MessageBoxText]
+GenericAccept=<Strings:FateGame.FateHUD.HUDButtonA> Accept
+GenericCancel=<Strings:FateGame.FateHUD.HUDButtonB> Back
+GenericCancelPC=<Strings:FateGame.FateHUD.HUDButtonH> Back
+GenericBack=<Strings:FateGame.FateHUD.HUDButtonB> Back
+GenericContinue=<Strings:FateGame.FateHUD.HUDButtonA> Continue
+GenericYes=<Strings:FateGame.FateHUD.HUDButtonA> Yes
+GenericYesPC=<Strings:FateGame.FateHUD.HUDButtonQ> Yes
+GenericNo=<Strings:FateGame.FateHUD.HUDButtonB> No
+GenericRetry=<Strings:FateGame.FateHUD.HUDButtonX> Retry
+AcceptSelectDevice=<Strings:FateGame.FateHUD.HUDButtonA> Select Storage Device
+CancelContinueAnyway=<Strings:FateGame.FateHUD.HUDButtonB> Continue Anyway
+AcceptContinueAnyway=<Strings:FateGame.FateHUD.HUDButtonA> Continue Anyway
+AcceptLeave=<Strings:FateGame.FateHUD.HUDButtonA> Confirm
+AcceptLeavePC=<Strings:FateGame.FateHUD.HUDButtonQ> Confirm
+CancelStay=<Strings:FateGame.FateHUD.HUDButtonB> Back
+CancelStayPC=<Strings:FateGame.FateHUD.HUDButtonH> Back
+DisconnectTitle=Controller Disconnected
+DisconnectBody=Please reconnect the controller to continue playing.
+DisconnectBodyXboxOne=Please reconnect a controller for `~ and press the A button to continue playing.
+DisconnectBodyGuestXboxOne=Please reconnect a controller and press the A button to continue playing.
+DisconnectBodyPS3=Please reconnect a wireless controller to continue playing.
+DisconnectBodyPS4=Please reconnect a DUALSHOCK®4 wireless controller to continue playing.
+OptionRequiresRestart=You must restart your game for all settings to take effect.
+
+AcceptChooseProfile=<Strings:FateGame.FateHUD.HUDButtonX> Sign In
+CancelContinueWithoutSaving=<Strings:FateGame.FateHUD.HUDButtonB> Continue Without Saving
+CancelContinueWithoutSavingPC=<Strings:FateGame.FateHUD.HUDButtonH> Continue Without Saving
+AreaJumpEnter=<Strings:FateGame.FateHUD.HUDButtonA> Enter
+AreaJumpEnterPC=<Strings:FateGame.FateHUD.HUDButtonC> Enter
+
+SavingCheckpointWarning_Title=Saving Content
+SavingCheckpointWarning_Message=Saving content. Please don't turn off your console.
+ReturnToMainMenu_Title=Quit to Main Menu
+ReturnToMainMenu_Message=Are you sure you want to exit the game? Any unsaved progress will be lost.
+RestartCheckpoint_Title=Restart Checkpoint
+RestartCheckpoint_Message=Are you sure you want to load your last checkpoint? Any unsaved progress will be lost.
+QuitGame_Title=Quit
+QuitGame_Message=Are you sure you want to quit?
+OptionsExit_Title=Leave Options
+OptionsExit_Message=Any unsaved options will be lost - are you sure you want to exit?
+
+AreaJumpTitle=PLACEHOLDER TITLE
+AreaJumpTitleApt=Apartments
+AreaJumpTitleAlley=Alley
+AreaJumpTitleMental=Lux Aeterna Psychiatric Hospital
+AreaJumpTitleChurch=Church
+AreaJumpTitleCemetery=Ashland Hills Cemetery
+AreaJumpTitleMuseum=Salem History Museum
+AreaJumpTitleStation=Salem Police Department
+AreaJumpTitleTown=Town
+AreaJumpTitleMansion=Judgment House
+
+AreaJumpBody=Warning: Proceeding to the final encounter will make it impossible to return to Salem. Do you want to continue?
+
+FrontEndInstallStatusTitle=Area Not Yet Installed
+FrontEndInstallStatusBody=The area you are attempting to play is still installing.
+FrontEndInstallStatusCompletedTitle=Area Installation Completed
+FrontEndInstallStatusCompletedBody=The area has been completely installed.
+
+[MessageBoxErrorStrings]
+ErrorTitle=Error
+
+; Copied from Gears 3. These likely need to be changed for platform-specific terminology!
+NoSignIn_Title=Data Won't Be Saved
+NoSignIn_Mesaage=The selected controller is not signed in to a profile. To save your configuration and progress, sign in to a profile.
+
+NoSignInPC_Title=Data Won't Be Saved
+NoSignIn_Message_PC=You are not signed in to Steam. To save your configuration and progress, sign in to a Steam account.
+
+NoDevice_Title=No Storage Device
+NoDevice_Message=Are you sure you wish to continue? Gameplay will not be saved without a selected storage device.
+
+SelectedStorageDeviceRemovedWarning_Title=Storage Device Removed
+SelectedStorageDeviceRemovedWarning_Message=Autosaving is now disabled because the selected storage device was removed. You must select a storage device to re-enable autosaving.
+
+OverwriteSaveCheck_Title=Checking Storage Device
+OverwriteSaveCheck_Message=This may take a while.
+
+OverwriteSaveWarning_Title=Overwrite Save
+OverwriteSaveWarning_Message=Are you sure you wish to overwrite your save?
+
+SaveFileIsNotYours_Title=Cannot Use Saved Game Content
+SaveFileIsNotYours_Message=Saved game content cannot be used as it was created by another user. You will be returned to the title screen. Please start a new game.
+
+SettingsFileIsNotYours_Title=Cannot Use Saved Settings
+SettingsFileIsNotYours_Message=Saved settings data cannot be used as it was created by another user. Continuing will overwrite saved settings.
+
+SaveFileCorrupt_Title=Save File Corrupt
+SaveFileCorrupt_Message=Saved game content could not be accessed. It may be corrupt or missing. You will be returned to the title screen. Please start a new game.
+
+SettingsFileReadFailed_Title=Failed To Read Settings
+SettingsFileReadFailed_Message=Saved settings data could not be accessed. It may be corrupt or missing. If you choose to continue, saved settings will be overwritten.
+
+SettingsFileReread_Title=Reading Settings Data
+SettingsFileReread_Message=This may take a while.
+
+TrophySystemInitializing_Title=Initializing Trophy System
+TrophySystemInitializing_Message=You cannot proceed because the trophy system has not yet finished initializing. Sorry, please wait.
+
+SavingContentWarning_Title=Auto Save Warning
+SavingContentWarning_Message=When you see this icon it means the game is saving progress. Do not turn off or unplug your console.
+SavingContentWarning_MessagePC=When you see this icon it means the game is saving progress. Do not turn off or unplug your computer.
+SavingContentWarning_MessageXbox360=When you see this icon it means the game is saving progress. Do not turn off or unplug your console.
+SavingContentWarning_MessagePS3=When you see this icon it means the game is saving progress. Do not turn off or unplug your PlayStation®3 system.
+SavingContentWarning_MessagePS4=When you see this icon it means the game is saving progress. Do not turn off or unplug your PlayStation®4 system.
+
+IllegalSigninChange_Title=Sign-In Status Changed
+IllegalSigninChange_Message=You have returned to the title screen because the number of signed-in players has changed.
+;===========================================================
+; Score Descriptions
+;===========================================================
+[ScoreDescription]
+Award_NoWrong=You got 3 stars!
+Award_OneWrong=You got 2 stars.
+Award_TwoWrong=You got 1 star.
+Award_ThreeWrong=You got no stars.
+Award_WrongAnswer=Your choice was incorrect.
+Award_Search=You completed a search.
+Award_Eavesdrop=You completed an eavesdrop.
+
+;===========================================================
+;WAYPOINT TEXT
+;===========================================================
+
+
+[WaypointText]
+ep01_Abigail=Ghost Girl
+ep02_wp_crimescene=Investigation
+ep02_wp_apartment=Investigation
+ep03_wp_nave=Investigation
+ep03_wp_attic=Investigation
+ep03_wp_priestdistract=Priest
+ep04_JoyWitness=Witness
+ep04_cop=Cop
+
+Ep06_Joy=Joy
+Ep06_Orderly=Orderly
+Ep06_Cat=Cat
+Ep06_JoyIris=Joy and Iris
+
+Ep08_Officer=Officer
+
+CemeteryGate=Cemetery Gate
+InvestigationWaypoint=Investigation
+ep03_gate=Church
+ep04_gate=Salem Police Department
+ep05_gate=Ashland Hills Cemetery
+ep06_gate=Lux Aeterna
+ep07_gate=Salem History Museum
+ep08_gate=Church
+ep09_gate=Judgment House
+ep12_gate=Salem History Museum
+
+
+;===============================================================================
+; Touch Data
+;===============================================================================
+
+[TouchKeywords]
+
+;--- episode 02 ---
+ep02_photo_01 =Priest
+ep02_photo_02 =Mother
+ep02_photo_03 =Self
+
+;--- episode 04 ---
+ep04_blackmailphoto_01 =Mug Shot
+ep04_blackmailphoto_02 =Criminal Record
+ep04_blackmailphoto_03 =Confidential
+
+ep04_docs_02 =Documents
+
+;--- episode 05 ---
+ep05_tree_01 =Crack
+ep05_tree_02 =Rope
+ep05_tree_03 =Branch
+
+ep05_sophia_01 =Victim
+
+;--- episode 07 ---
+ep07_stones_01 =Stain
+ep07_stones_02 =Crack
+ep07_stones_03 =Rope
+
+ep07_crystal_01 =Crystal Necklace
+ep07_crystal_02 =Locket Necklace
+ep07_crystal_03 =Plaque
+
+ep07_gallows_01 =Trap Door
+ep07_gallows_02 =Footprint
+ep07_gallows_03 =Busted Board
+
+;--- episode 08 ---
+ep08_priest_01 =Wound
+ep08_priest_02 =Robe
+ep08_priest_03 =Rosary
+
+ep08_cat_01 =Cat
+
+ep08_key_01 =Key
+ep08_key_02 =Spoon
+ep08_key_03 =Fork
+
+[TouchKeywordDescriptions]
+;--- episode 02 ---
+ep02_photo_01 = A photo of a young girl and a priest in front of the local church.
+ep02_photo_02 = A photo of a young girl and an older woman, most likely a relative.
+ep02_photo_03 = A photo of a young girl, taken by herself in this apartment.
+
+;--- episode 04 ---
+ep04_blackmailphoto_01 = My mug shot. I thought Rex suppressed this.
+ep04_blackmailphoto_02 = I recognize that guy. I ran with him when I was a kid.
+ep04_blackmailphoto_03 = This file is confidential.
+
+ep04_docs_02 = Documents from my murder investigation.
+
+;--- episode 05 ---
+ep05_tree_01 = A deep scratch caused by something heavy hitting the tree.
+ep05_tree_02 = A rope tied around the tree.
+ep05_tree_03 = Weathered remains of a tree branch.
+
+ep05_sophia_01 = Grabbing her arm made some weird, flashback of her death appears. Does this happen whenever ghost's touch?
+
+;--- episode 07 ---
+ep07_stones_01 = How long has this bloodstain been on this rock?
+ep07_stones_02 = I wonder if it cracked when it was dropped.
+ep07_stones_03 = Was this used to hold the rocks here?
+
+ep07_crystal_01 = A crystal believed to be able to tell the future.
+ep07_crystal_02 = A locket necklace.
+ep07_crystal_03 = A plaque denoting these pendants as belonging to families from the Puritan era of Salem's history.
+
+ep07_gallows_01 = The door swings down and the victim hangs to death.
+ep07_gallows_02 = Are these footprints recent?
+ep07_gallows_03 = Could this have been caused by a violent struggle?
+
+;--- episode 08 ---
+ep08_priest_01 = Poor man. His neck snapped completely. He never had a chance.
+ep08_priest_02 = The priest's sacramental garments.
+ep08_priest_03 = He probably had this for years.
+
+ep08_cat_01 = Touching the cat gave me a vision of what it saw when the killer was here. Man, I'm starting to undertstand why cat's freak out all the time.
+
+ep08_key_01 = A mysterious key.
+ep08_key_02 = A standard spoon, most likely from the church's downstairs kitchen.
+ep08_key_03 = A standard fork, most likely from the church's downstairs kitchen.
+
+;===============================================================================
+; Tutorial Data
+;===============================================================================
+
+[TUTORIALS]
+
+
+;===============================================================================
+; COMBAT
+;===============================================================================
+
+TUT_COMBATDEMONS_TITLE=Demons
+TUT_COMBATDEMONS_BODY=If demons find you, they will hunt you down and suck your soul.
+
+TUT_COMBATHIDE_TITLE=Escape from Demons
+TUT_COMBATHIDE_BODY=The residue of ghost souls hides your presence from demons.
+
+TUT_COMBATHIDECHIAN_TITLE=Hide to Hide
+TUT_COMBATHIDECHAIN_BODY=You can move between hide objects to avoid demons.
+
+TUT_COMBATHIDESUCCESS_TITLE=Escape from Demons
+TUT_COMBATHIDESUCCESS_BODY=If demons can't find you for awhile, they will stop checking and leave.
+
+TUT_COMBATDETECT_TITLE=Approaching Demons
+TUT_COMBATDETECT_BODY=Hold <Strings:FateGame.FateHUD.HUDButtonD> to see demons through walls. Remember to always approach a demon carefully.
+
+TUT_COMBATEXECUTE_TITLE=Execute the Demon
+TUT_COMBATEXECUTE_BODY=You must approach the demon from behind if you want to execute it. Holding <Strings:FateGame.FateHUD.HUDButtonF> will attempt an execution.
+
+TUT_COMBATEXECUTEFAIL_TITLE=Failed Execution
+TUT_COMBATEXECUTEFAIL_BODY=You failed to execute a demon. Try again by holding <Strings:FateGame.FateHUD.HUDButtonF>, then quickly matching the combination shown to finish off the demon.
+
+
+HINT_HIDE_TITLE=Hide
+HINT_HIDE_BODY=<Strings:FateGame.FateHUD.HUDButtonF> Hide 
+
+HINT_HIDECHAIN_TITLE=Hide to Hide
+HINT_HIDECHAIN_BODY= A ghost can travel between hiding spots without the demon noticing.
+
+HINT_DETECT_TITLE=Approaching Demons
+HINT_DETECT_BODY=Holding <Strings:FateGame.FateHUD.HUDButtonD> detects demons.
+
+
+
+;===============================================================================
+
+TUT_LOOK_TITLE=Look
+TUT_LOOK_BODY=<Strings:FateGame.FateHUD.HUDBUttonL>
+
+TUT_MOVE_TITLE=Walk
+TUT_MOVE_BODY=<Strings:FateGame.FateHUD.HUDButtonK> 
+
+TUT_RUN_TITLE=Run
+TUT_RUN_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> and hold <Strings:FateGame.FateHUD.HUDBUttonE> to run.
+
+TUT_CAMERA_TITLE=Camera
+TUT_CAMERA_BODY=Use <Strings:FateGame.FateHUD.HUDBUttonL> to adjust the camera.
+
+TUT_ACTIVATE_TITLE=Activate
+TUT_ACTIVATE_BODY=Activate vestiges to restart their motion.
+
+TUT_PASS_TITLE=Pass Through
+TUT_PASS_BODY=<Strings:FateGame.FateHUD.HUDButtonK>
+
+TUT_REVEAL_TITLE=Reveal
+TUT_REVEAL_BODY=You can <font color="#FFB74A">Reveal</font> the residue of memories imprinted in this realm.
+
+TUT_MANIPULATE_TITLE=Poltergeist
+TUT_MANIPULATE_BODY=A ghost can cause poltergeists to manipulate people.
+
+TUT_MALFUNCTION_TITLE=Poltergeist
+TUT_MALFUNCTION_BODY=Poltergeist makes certain objects malfunction.
+
+TUT_TELEPORT_TITLE=Teleportation
+TUT_TELEPORT_BODY=Holding <Strings:FateGame.FateHUD.HUDButtonC> displays a destination marker. You can move the marker with <Strings:FateGame.FateHUD.HUDBUttonL>. Releasing <Strings:FateGame.FateHUD.HUDButtonC> will teleport you.
+
+TUT_CONSECRATED_TITLE=Salem Walls
+TUT_CONSECRATED_BODY=All buildings in Salem are consecrated to keep out spirits. Ghosts cannot walk through exterior walls or doors, but they can freely pass through interior walls, doors, and objects.
+
+TUT_REEXAMINE_TITLE=Re-Examine
+TUT_REEXAMINE_BODY=Re-examining collected clues will sometimes offer more information.
+
+TUT_COMBATCONTINUE_BUTTON=<Strings:FateGame.FateHUD.HUDButtonA> Continue
+
+TUT_COMBATDISTRACT_TITLE=Distract
+TUT_COMBATDISTRACT_BODY=Some objects can be activated to <font color="#FFB74A">distract</font> demons. This draws the demon's attention and allows you to sneak past them unnoticed. Using the ravens to <font color="#FFB74A">distract</font> the demons is often useful.
+
+TUT_CATHANDS_TITLE=Animals and Demon Hands
+TUT_CATHANDS_BODY=Ghosts can cross demon hands by possessing animals, just as they can with living people.
+
+TUT_CATCLIMB_TITLE=The Cat
+TUT_CATCLIMB_BODY=You can use <Strings:FateGame.FateHUD.HUDButtonK> and hold <Strings:FateGame.FateHUD.HUDBUttonE> to run while possessing the cat. Some ledges can be jumped onto by running up to them.
+
+TUT_DEDUCTION_TITLE=Conclude Investigation
+TUT_DEDUCTION_BODY=You have gathered enough clues to answer a question about the crime scene. To conclude an investigation,\npress <Strings:FateGame.FateHUD.HUDButtonY>.
+
+TUT_DEDUCTION2_TITLE=Conclude Investigation
+TUT_DEDUCTION2_BODY=You can launch the conclude investigation menu to attempt to answer new questions by\npressing <Strings:FateGame.FateHUD.HUDButtonY>.
+
+TUT_WALKFORWARD_TITLE=Walk
+TUT_WALKFORWARD_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> to walk forward.
+
+TUT_TURNKNOB_TITLE=Open
+TUT_TURNKNOB_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> to reach for the door.
+
+TUT_TOUCHFACE_TITLE=Touch
+TUT_TOUCHFACE_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> to reach for your face.
+
+TUT_ALIGNLEGS_TITLE=Return
+TUT_ALIGNLEGS_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> and <Strings:FateGame.FateHUD.HUDButtonL> to align your body.
+
+TUT_ALIGNARMS_TITLE=Return
+TUT_ALIGNARMS_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> and <Strings:FateGame.FateHUD.HUDButtonL> to align your body.
+
+TUT_ALIGNHEAD_TITLE=Return
+TUT_ALIGNHEAD_BODY=Use <Strings:FateGame.FateHUD.HUDButtonK> and <Strings:FateGame.FateHUD.HUDButtonL> to align your body.
+
+TUT_POSSESSION_TITLE=Solve Investigation
+TUT_POSSESSION_BODY=To solve an investigation you must first search for clues by inspecting suspicious objects and interacting with relevant people by using the <font color="#FFB74A">possess</font> ability.
+
+TUT_INFLUENCE_TITLE=Influence
+TUT_INFLUENCE_BODY=Your ability to correctly <font color="#FFB74A">influence</font> a person is dependent on the clues you find in investigations.
+ 
+TUT_AFTERDEDUCT_TITLE=Solve Investigation
+TUT_AFTERDEDUCT_BODY=Some investigations include multiple questions requring multiple answers.
+
+TUT_PASSTHROUGH_TITLE=Pass Through
+TUT_PASSTHROUGH_BODY= A ghost can pass through real world objects.
+
+TUT_COLLECTIBLES_TITLE=Case Files
+TUT_COLLECTIBLES_BODY=There are many types of objects to discover in Salem. Pay attention to your surroundings as you explore. Even the simplest paper can reveal secrets about Salem.
+TUT_COLLECTIBLES_BUTTON=<Strings:FateGame.FateHUD.HUDButtonA> Continue
+
+TUT_CLUELOGGER_TITLE=Clues
+TUT_CLUELOGGER_BODY=All clues discovered during investigations are logged here. Check back frequently to recall information about clues and the investigation where you found them.
+TUT_CLUELOGGER_BUTTON=<Strings:FateGame.FateUI.ContinuePrompt>
+
+TUT_OPTIONALCONTENT_TITLE=Side Cases
+TUT_OPTIONALCONTENT_BODY=Collected artifacts can be reviewed here. As you explore Salem, return here to study your collection.
+TUT_OPTIONALCONTENT_BUTTON=<Strings:FateGame.FateUI.ContinuePrompt>
+
+TUT_DEDUCT_TITLE=Conclude Investigation
+TUT_DEDUCT_BODY=While you can attempt to answer to your primary question at any time, thorough exploration of the entire scene is often necessary.
+TUT_DEDUCT_BUTTON=<Strings:FateGame.FateUI.ContinuePrompt>
+
+TUT_PEEK_TITLE=Peek
+TUT_PEEK_BODY=Peeking through the eyes of the living allows you to further your investigation by selecting the most relevant information you find.
+TUT_PEEK_BUTTON=<Strings:FateGame.FateUI.ContinuePrompt>
+
+TUT_TOUCH_TITLE=Touch
+TUT_TOUCH_BODY=You can receive psychic flashes from certain objects by pinpointing sounds denoting the strongest psychic energy.
+TUT_TOUCH_BUTTON=<Strings:FateGame.FateUI.ContinuePrompt>
+
+TUT_GHOSTINTERACTIONS_TITLE=Communicating with Spirits
+TUT_GHOSTINTERACTIONS_BODY=There are many souls trapped here. Some will ask for help, others will simply want to talk. You never know who might be able to give you interesting information.
+
+TUT_COMBATHIDEDISTRACT_TITLE=Hide
+TUT_COMBATHIDEDISTRACT_BODY=Hiding from demons can help you get closer to distract objects
+
+TUT_COMBATKILLDISTRACT_TITLE=Distract
+TUT_COMBATKILLDISTRACT_BODY=Distract the Demon
+
+TUT_REVEALREMOVE_TITLE=Reveal and Remove
+TUT_REVEALREMOVE_BODY=<font color="#FFB74A">Reveal and Remove</font> exposes or removes parts of a memory residue.
+
+;---Hints---
+
+HINT_TELEPORTHOLE_TITLE=Teleportation
+HINT_TELEPORTHOLE_BODY=Ghosts can teleport through gaps in objects. 
+
+HINT_TELEPORTHOLE2_TITLE=Teleportation
+HINT_TELEPORTHOLE2_BODY=Remember, you can aim through gaps in ghost objects to teleport to the other side. 
+
+HINT_TELEPORTGAP_TITLE=
+HINT_TELEPORTGAP_BODY=Remember, you can teleport across gaps by holding and releasing <Strings:FateGame.FateHUD.HUDButtonC>.
+
+HINT_EXPLOREHOUSE_TITLE=
+HINT_EXPLOREHOUSE_BODY=Search the rest of the house and look for another staircase down.
+
+HINT_EXPLORECELLAR_TITLE=
+HINT_EXPLORECELLAR_BODY=Search the cellar for unexplored areas.
+
+HINT_FIRSTPERSONMODE_TITLE=Zoom
+HINT_FIRSTPERSONMODE_BODY=<Strings:FateGame.FateHUD.HUDButtonP> Zoom the Camera.
+
+;---Reminders---
+REMINDER_HIDE_NOW_TITLE=Hide
+REMINDER_HIDE_NOW_BODY=Use Hide to avoid demons.
+
+REMINDER_HIDE_TO_HIDE_TITLE=Escape from Demons
+REMINDER_HIDE_TO_HIDE_BODY=When demons lose you they will start to check hiding spots to find you.
+
+;---TestGroup1---
+
+[TestTutorial1 FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonX> get rid of this tutorial.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---TestGroup2---
+
+[TestTutorial2 FateTutorialDataProvider]
+TutorialText=This tutorial will disappear in 5 seconds.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---TestGroup3---
+
+[TestTutorial3 FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonB> get rid of this tutorial.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+
+;---GlobalTutorials---
+
+[AbilityTutorial_Reveal FateTutorialDataProvider]
+TutorialText=You can materialize or dematerialize some of the more fragile ghostly vestiges to alter your path.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[GlobalTutorial_Score1 FateTutorialDataProvider]
+TutorialText=Your detective prowess is scored based on the various interactions in each investigation.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[GlobalTutorial_Score2 FateTutorialDataProvider]
+TutorialText=Your detective prowess is scored based on the various interactions in each investigation.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---CombatTutorials---
+
+[CombatTutorial_Distract FateTutorialDataProvider]
+TutorialText=Some objects can be activated to <font color="#FFB74A">distract</font> demons, drawing their attention and making them vulnerable. Using the ravens will <font color="#FFB74A">distract</font> the demons.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[CombatTutorial_Hide FateTutorialDataProvider]
+TutorialText=Some living world objects can be used to Hide from demons. Entering a Hide object while undetected can provide a safe haven.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[CombatTutorial_AirExecute FateTutorialDataProvider]
+TutorialText=Demons are deadly opponents so you have to use tactics in order to kill them. You can perform an aerial possession by floating down from above a demon and pressing the X button. Use Aerial possession now on the demon below. 
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+
+;---Ep01Tutorial---
+
+[Ep01Tutorial_Walk FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonK> Walk
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Look FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonL> Look
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Run FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonE> Run
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Float FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonX> Float Down
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Talk FateTutorialDataProvider]
+TutorialText=Some ghosts will talk to you. <Strings:FateGame.FateHUD.HUDButtonX> Talk
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Climb FateTutorialDataProvider]
+TutorialText=Approach an edge to climb up.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Jump FateTutorialDataProvider]
+TutorialText=Hold <Strings:FateGame.FateHUD.HUDButtonF> to jump across.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Activate FateTutorialDataProvider]
+TutorialText=<Strings:FateGame.FateHUD.HUDButtonX> activate ghost objects.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Interrogate FateTutorialDataProvider]
+TutorialText=Press the button associated with each topic to question a ghost. 
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Ghost_Objects FateTutorialDataProvider]
+TutorialText=This realm contains vestiges of the past. Ghosts cannot pass through them. 
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Combat1 FateTutorialDataProvider]
+TutorialText=If alerted to your presence, a demon will hunt you down and destroy your soul.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep01Tutorial_Combat2 FateTutorialDataProvider]
+TutorialText=When the symbol above a demon's head narrows, sneak up from behind to possess and kill it. When the symbol above its head gets wider, it is preparing to attack.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---Ep02Tutorial---
+
+[Ep02Tutorial_Possess FateTutorialDataProvider]
+TutorialText=During this investigation, you will need to <font color="#FFB74A">possess</font> the nearby cops and bystanders to gain information about your murder. While possessing them, you will be able to <font color="#FFB74A">eavesdrop</font> on their conversations, <font color="#FFB74A">peek</font> through their eyes, and <font color="#FFB74A">influence</font> their thoughts or actions.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep02Tutorial_MemoryResidue FateTutorialDataProvider]
+TutorialText=You have the special ability to <font color="#FFB74A">reveal</font> past memories. With this ability you have found a <font color="#FFB74A">memory residue</font>. After you successfully <font color="#FFB74A">analyze</font> it by selecting the most relevant descriptors, the pieced-together information will unlock a memory with valuable information.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---Ep03Tutorial---
+
+[ep03_deactivate_tut FateTutorialDataProvider]
+TutorialText=This is the deactivate tutorial for the episode 3 level.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[ep03_self_influence_tut FateTutorialDataProvider]
+TutorialText=This is the episode 3 tutorial message for self influence.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_AerialKill FateTutorialDataProvider]
+TutorialText=Use terrain of differing heights to your advantage. Perform an aerial possession by floating down from above a demon and pressing the X button. Use aerial possession now on a demon below.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_ReexamineIntro1 FateTutorialDataProvider]
+TutorialText=If you look closely at the clues you already have, they will sometimes give you more information.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_ReexamineIntro2 FateTutorialDataProvider]
+TutorialText=The re-examine ability allows you to choose an older clue and think on it more, often yielding additional clues.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_Hands1 FateTutorialDataProvider]
+TutorialText=A ghost can possess a human and hitchhike in order to safely cross demon hands.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_CatIntro1 FateTutorialDataProvider]
+TutorialText=Ghosts can possess some animals, such as cats, just like they can humans. Unlike possessing humans, who are stronger willed, a possessed animal can be directly controlled.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_CatIntro2 FateTutorialDataProvider]
+TutorialText=Cats can fit into small spaces and run on narrow ledges. They can also jump up onto things when running.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_CatHands1 FateTutorialDataProvider]
+TutorialText=A ghost who possesses an animal can safely cross demon hands, just as when possessing a human.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_CatDemon1 FateTutorialDataProvider]
+TutorialText=Demons ignore cats in the same way that they ignore humans and other living creatures. You can possess a cat to hide from demons and sneak by them undetected.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_CatClimb1 FateTutorialDataProvider]
+TutorialText=Cats are excellent climbers. Look for things in the environment, such as ivy, that the cat might be able to climb to reach places you otherwise would not have access to.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_Malfunction1 FateTutorialDataProvider]
+TutorialText=Ghosts can malfunction some electronic objects in the living world causing them to short circuit.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep03Tutorial_Malfunction2 FateTutorialDataProvider]
+TutorialText=The living tend to notice when electronics activate unexpectedly and will often react to them. Look for a malfunction object now to get the priest's attention.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+
+
+;---Ep05Tutorial---
+
+[Ep05Tutorial_Teleport1 FateTutorialDataProvider]
+TutorialText=You are able to teleport in order to cross long distances in the blink of an eye. This takes concentration and a ghost needs time to recover in between teleports.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep05Tutorial_Teleport2 FateTutorialDataProvider]
+TutorialText=Press <Strings:FateGame.FateHUD.HUDButtonC> to teleport directly ahead. Holding <Strings:FateGame.FateHUD.HUDButtonC> displays a destination marker which can be moved with the RIGHT STICK. Release <Strings:FateGame.FateHUD.HUDButtonC> to teleport to the desired location.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep05Tutorial_Teleport3 FateTutorialDataProvider]
+TutorialText=teleport can also be used to reach areas that are too high to reach normally. Hold <Strings:FateGame.FateHUD.HUDButtonC> to display the destination marker and look for the animated icon indicating a climb-up point.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[Ep05Tutorial_Teleport4 FateTutorialDataProvider]
+TutorialText=You can also use the teleport ability in combat as a quick dash or to reach strategic points that give you an edge over demons.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---Ep06Tutorial---
+
+[Ep06Tutorial_Remove1 FateTutorialDataProvider]
+TutorialText=Similar to <font color="#FFB74A">Reveal</font>, you can also <font color="#FFB74A">Remove</font> some vestiges, which can help you reach areas once blocked.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+;---Ep09Tutorial---
+
+[EP09Tutorial_Hover_Teleport FateTutorialDataProvider]
+TutorialText=While floating through the air or riding a ghost wind, the player can hover in place, rotate and then teleport in desired direction.
+TutorialActionText=<Strings:FateGame.FateUI.ContinuePrompt>
+
+[AudioOptions]
+On=On
+Off=Off
+
+[GameOptions]
+InputType=Input Type
+StickConfiguation=Controller Layout
+InvertXAxis=Invert X Axis
+InvertYAxis=Invert Y Axis
+Sensitivity=Sensitivity
+Vibration=Vibration
+Gamepad=Gamepad
+Keyboard=Mouse / Keyboard
+Standard=Standard
+Legacy=Legacy
+Southpaw=Southpaw
+LegacySouthpaw=Legacy Southpaw
+Low=Low
+Medium=Medium
+High=High
+On=On
+Off=Off
+
+
+[PCVideoOptions]
+Resolution=Screen Resolution
+Fullscreen=Fullscreen
+VSync=Vertical Sync
+DepthOfField=Depth of Field
+MotionBlur=Motion Blur
+Bloom=Bloom
+AmbientOcclusion=Ambient Occlusion
+Distortion=Distortion
+AntiAliasing=Anti-Aliasing
+TextureLOD=Texture Level of Detail
+TextureFilter=Texture Filtering
+ShadowQuality=Shadow Quality
+ShaderQuality=Shader Quality
+ParticleEffects=Particle Effects
+On=On
+Off=Off
+Low=Low
+Medium=Medium
+High=High
+FXAA_Low=FXAA (Low)
+FXAA_Medium=FXAA (Medium)
+FXAA_High=FXAA (High)
+MSAA_4x=4x MSAA
+EQAA_4f8x=4f8x EQAA
+EQAA_4f16x=4f16x EQAA
+Point=Point
+Bilinear=Bilinear
+Trilinear=Trilinear
+AnisotropicPoint=Anisotropic
+AnisotropicLinear2X=2x Anisotropic
+AnisotropicLinear4X=4x Anisotropic
+AnisotropicLinear8X=8x Anisotropic
+AnisotropicLinear16X=16x Anisotropic
+SSAO=SSAO
+HDAO_Low=HDAO (Low)
+HDAO_Medium=HDAO (Medium)
+HDAO_High=HDAO (High)
+HDAO_Ultra=HDAO (Ultra)
+
+[HudAutoFills]
+;=== TITLE SCREEN ===
+TitleStart=PRESS START
+NextGenStart=PRESS <Strings:FateGame.FateHUD.HUDButtonA>
+TitleLegal=© 2014 SQUARE ENIX CO., LTD. All rights reserved.
+;=== MAIN MENU ===
+BtnContinue=Continue
+BtnNewGame=New Game
+BtnOptions=Options
+BtnDesktop=Quit
+BtnOptionsPC=PC Options
+BtnOptionsGame=Game Options
+BtnOptionsAV=A/V Options
+BtnCredits=Credits
+BtnOptionsXB1=<Strings:FateGame.FateHUD.HUDButtonX> Help
+BtnStorage=<Strings:FateGame.FateHUD.HUDButtonX> Change Storage Device
+BtnSelect=<Strings:FateGame.FateHUD.HUDButtonA> Select
+BtnBack=<Strings:FateGame.FateHUD.HUDButtonB> Back
+;=== GAME OPTIONS ===
+ControlsTopLeft1=(HOLD) Teleport
+ControlsTopLeft2=(HOLD) Run
+ControlsTopRight1=(HOLD) Detect Mode
+ControlsTopRight2=Reveal, Remove, Poltergeist, Possess<br>Hide, (HOLD) Execute
+ControlsLS=Movement
+ControlsLSFlip=<Strings:FateGame.HudAutoFills.ControlsRS>
+ControlsRS=Camera Control<br>(PRESS) Zoom
+ControlsRSFlip=<Strings:FateGame.HudAutoFills.ControlsLS>
+ControlsMenu=Clues, Side Cases
+ControlsStart=Pause Menu
+ControlsFaceLeft=Interact
+ControlsFaceTop=Conclude Investigation
+ControlsFaceRight=Back, Skip Cinematics
+ControlsFaceBottom=Select
+ControlsClickLeft=<Strings:FateGame.HudAutoFills.ControlsFaceBottom><br><Strings:FateGame.HudAutoFills.ControlsTopLeft1>
+ControlsMouse=Camera Control
+ControlsSpace=Zoom
+;=== A/V OPTIONS ===
+DisplayBrightness=Brightness
+DisplaySubtitles=Subtitles
+DisplayMaster=Master Volume
+DisplayMusic=Music Volume
+DisplayVO=VO Volume
+DisplaySFX=SFX Volume
+BtnGamma=ADJUST
+DisplayGamma=Adjust the slider until the first image is just barely visible
+;=== PAUSE SCREEN ===
+PauseTitle=Game Paused
+PauseResume=Resume Game
+BtnRestart=Restart From Last Checkpoint
+BtnQuit=Quit Game
+;=== INTERROGATE ===
+InterrogateFaceUp=<Strings:FateGame.FateHUD.HUDButtonY>
+InterrogateFaceLeft=<Strings:FateGame.FateHUD.HUDButtonX>
+InterrogateFaceRight=<Strings:FateGame.FateHUD.HUDButtonB>
+InterrogateFaceDown=<Strings:FateGame.FateHUD.HUDButtonA>
+;=== JOURNAL ===
+ClueLoggerTitle=Clues
+JournalTitle=Side Cases
+EPObjTitle=Current Episode Objective
+GPObjTitle=Current Objective
+MenuBumpers=<Strings:FateGame.FateHUD.HUDButtonE><Strings:FateGame.FateHUD.HUDButtonF>
+CategoryBumpers=<Strings:FateGame.FateHUD.HUDButtonC><Strings:FateGame.FateHUD.HUDButtonD>
+SortHelper=<Strings:FateGame.FateHUD.HUDButtonY> Sort
+;=== POSSESSION ===
+DispossessWidget=Dispossess
+DispossessWidgetBlank=
+DispossessWidgetCat=
+InfluenceWidget=Influence
+InfluenceWidgetBlank=
+InfluenceWidgetCat=
+EavesdropWidget=Eavesdrop
+EavesdropWidgetBlank=
+EavesdropWidgetCat=
+PeekWidget=Peek
+PeekWidgetBlank=
+PeekWidgetCat=
+PossessFaceUp=<Strings:FateGame.FateHUD.HUDButtonY>
+PossessFaceLeft=<Strings:FateGame.FateHUD.HUDButtonX>
+PossessFaceRight=<Strings:FateGame.FateHUD.HUDButtonB>
+PossessFaceDown=<Strings:FateGame.FateHUD.HUDButtonT>
+;=== READ ===
+ReadTextTest01=TEXT GOES HERE
+ReadImageTest01=FateRead.Tex.fosters_photo
+EP02_TenantHeader=Missing Persons Status Request
+EP02_TenantField=Please Note:
+EP02_TenantPsychic=This is the same Cassandra Foster who occasionally worked with Salem P.D. as a psychic consultant.
+EP04_AutopsyHeader=Autopsy Report
+EP04_AutopsyCause=Cause of Death: Ligature Strangulation
+EP04_AutopsyInjuries=Trauma to neck and larynx via garrotting; severe abrasions to wrists and ankles, most likely the result of being bound by hemp rope, consistent with all other Bell Killer murders.
+EP04_AutopsyManner=Ruling: Homicide
+EP04_LineupHeader=Suspect Lineup
+EP04_LineupHeight=Height: 6'2"
+EP04_LineupWeight=Weight: 215 lbs.
+EP04_LineupBuild=Build: Athletic
+EP04_LineupEthnicity=Ethnicity: Caucasian?
+EP04_LineupEyes=Eye Color: Blue
+EP04_LineupMisc=Identifying Marks/Attire: Always seen in mask/hood
+EP04_PosterHeader=Missing Persons Poster
+EP04_PosterNote=Update to reflect recent developments
+EP04_PosterAuthor=Stewart
+EP07_NewspaperHeader=Salem's Psychic History
+EP07_NewspaperGruesome=PSYCHIC LEADS POLICE TO GRUESOME DISCOVERY
+EP07_NewspaperSophia=LOCAL CHILD MEDIUM, SOPHIA BAKER, FINDS MISSING MAN
+EP07_NewspaperAuthorities=ROSE CAMPBELL, SALEM HIGH STUDENT, CLAIMS PSYCHIC POWERS
+EP07_Newspaper20Yrs=MEDIUM SOLVES TWENTY-YEAR-OLD MYSTERY
+EP07_NewspaperSPD=ANOTHER MURDER CLOSED WITH PSYCHIC HELP? SPD RESPONDS
+EP07_NewspaperPsychics=OP/ED: DO PSYCHICS REALLY EXIST?
+EP09_Newspaper01_Header=Old Salem Newspaper
+EP09_Newspaper01_Date=Friday, December 18, 1903
+EP09_Newspaper01_Headline=THE DEVIL MADE ME DO IT!
+EP09_Newspaper01_Teaser=Mayor Studer deflects blame after being charged with a series of torturous murders
+EP09_Newspaper02_Header=Old Salem Newspaper
+EP09_Newspaper02_Date=Wednesday, June 5, 1940
+EP09_Newspaper02_Headline=THIRD HANGING VICTIM DISCOVERED
+EP09_Newspaper02_Teaser=Bizarre hangings in three recent murders harken back to Salem's shameful past
+;=== MUSEUM READS ===
+ep07_judgement_house_title=Salem Witch Trial "Judgment House"
+ep07_judgement_house_placard=Owned by Judge Hathorne, one of the most influential judges during the witch trials, this historic mansion also served as courtroom for many of the trials and sentencing hearings during the hysteria that blanketed Salem in 1692.
+ep07_gallows_title=I NEED TEXT
+ep07_gallows_placard=Hanging was the only method of execution used in Salem during the witch trials. People did die under certain interrogation methods (see the Pressing Stones and Dunking Chair exhibits), but contrary to some beliefs, no witches were ever burned in Salem.
+ep07_dunking_chair_title=I NEED TEXT
+ep07_dunking_chair_placard=Also known as the "ducking stool" or the medieval term "cucking stool," this device could be used for interrogation or just public humiliation, like the pillory. It was used for punishing women for various social offenses, but also for dishonest tradesmen.
+ep07_pressing_stones_title=I NEED TEXT
+ep07_pressing_stones_placard=Pressing stones did claim the life of one of the victims of the witch trials of 1692, but it was an interrogation technique, not an execution. If the initial heavy stones did not produce results, more stones would be piled on top until the desired result was achieved.
+ep07_stake_title=I NEED TEXT
+ep07_stake_placard=Burning at the stake was a common form of execution for people convicted of witchcraft in Europe, but this was never used at the Salem witch trials.
+ep07_pillory_title=I NEED TEXT
+ep07_pillory_placard=As far as historians know, no one ever died in a pillory in Salem, though many probably felt they were dying of shame. In other places, though, a captive was subject to physical abuse while thus trapped and defenseless, and this abuse (such as whipping or stoning) did occasionally prove lethal.
+ep07_puritan_clothing_title=I NEED TEXT
+ep07_puritan_clothing_placard=The popular image of Puritans involves simple black clothing, but Puritans really only wore black on Sundays and special occasions. Since their clothing was generally colors using vegetable dyes, black was very rare and expensive. More common colors were brown, green, or red.
+ep07_tranquillzer_chair_title=I NEED TEXT
+ep07_tranquillzer_chair_placard=In the late 1700s, Dr. Benjamin Rush invented psychiatric devices such as this one, base around the idea that controlling blood flow to the brain could help the mentally ill. This chair, known as the "Tranquilizer" chair, was meant to hold the head upright to prevent too much blood from inflaming the brain.
+ep07_specialty_chairs_title=I NEED TEXT
+ep07_specialty_chairs_placard=Wheels have been attached to chairs for centuries to help transport the sick, but the wheel chair in its current design (two large wheels in back, two small wheels in front) was first patented in 1896. This made moving patients at the Fairhaven Asylum (as it was called then) much easier for everyone involved. Portable toilets that could be brought directly to patient rooms were also a boon to the nonambulatory ill.
+ep07_hospital_bed_title=I NEED TEXT
+ep07_hospital_bed_placard=Hospital beds with adjustable sides, like those in use today, were available beginning in the mid-1800s. These would keep patients from falling out of their beds without having to restrain them uncomfortably. In mental hospitals, however, restraining the patients themselves (either physically or chemically) was much more standard practice, and so the beds in Fairhaven Asylum were usually simple beds you see in this exhibit.
+ep07_medical_observation_theater_title=I NEED TEXT
+ep07_medical_observation_theater_placard=A great deal of the conventional wisdom in early psychiatry centered around finding physical manifestations of mental illness. Asylums such as Salem's Fairhaven functioned as research facilities, and their patients were most often test subjects. This research included the dissection of recently dead patients to explore the curiosities of the lunatic brain, and also, horribly, vivisections of living patients in misguided attempts to observe abnormal living brain functions.
+
+ep07_death_penalty_placard_title=Puritans and the Death Penalty
+ep07_death_penalty_placard=Though Puritans had religious convictions about witchcraft and its dangers to the soul, they only wanted witches to repent and purify their souls. The death penalty for witchcraft was actually forced upon them by English law, which applied to the colonies before the formation of the United States.
+ep07_repentant_placard_title=Repentant Accusers
+ep07_repentant_placard=Some of the accusers and judges expressed public regret for their role in the Salem witch trials in the years that followed, including Judge Samuel Sewall.
+ep07_governor_placard_title=The Absent Governor
+ep07_governor_placard=Governor William Phips established the court in Salem that had authority to conduct the witch trials, and then returned to Boston for the summer of 1692. He then had military business in Maine that kept him away from the growing hysteria in Salem, and was shocked at the court's actions in his absence. He finally halted the activities of the court after his own wife was accused of witchcraft.
+ep07_spectral_evidence_placard_title=Spectral Evidence
+ep07_spectral_evidence_placard=The famous Puritan preacher Cotton Mather issued a statement warning against the use of "spectral evidence" (the use of dreams and visions) in the witch trials. This warning was ignored by the witch courts.
+ep07_pardon_placard_title=Final Pardon
+ep07_pardon_placard=In May, 1693, Governor William Phips issued a pardon for all of the remaining jailed people who had been accused of witchcraft. The Commonwealth of Massachusetts did not formally apologize for its role in the witch trials until 1957.
+ep07_touch_test_placard_title=Touch Test
+ep07_touch_test_placard=A common trick used in the witch trials was the "touch test." If the accused witch touched the victim while the victim was having a fit, and the fit then stopped, that meant the accused was the person who had afflicted the victim.
+ep07_hawthorne_placard_title=Hawthorne and Hathorne
+ep07_hawthorne_placard=Nathaniel Hawthorne's classic novel, The Scarlet Letter, is set in Salem in the 1640s, about 50 years before the witch trials. Hawthorne changed the spelling of his name to separate himself from his famous ancestor, John Hathorne, the unrepentant witch trial judge.
+ep07_witches_church_placard_title=Witches and the Early Church
+ep07_witches_church_placard=St. Augustine of Hippo argued in the early 400s that only God had supernatural powers, and so the church need not concern itself with non-existent magic and witches.
+ep07_witch_hysteria_placard_title=Witch Hysteria in Europe and Salem
+ep07_witch_hysteria_placard=Between 1500 and 1660, tens of thousands of people were executed as witches in Europe. By contrast, the Salem witch hysteria lasted less than a year, and resulted in the executions of 19 people. The Salem hysteria is an undeniable tragedy, but on a much smaller scale.
+ep07_magic_food_placard_title=Magic of Food Poisoning?
+ep07_magic_food_placard=Recent research has pointed to an interesting theory of the witch hysteria of 1692: it was preceded by a rye ergot (fungus) outbreak, which caused hallucinogenic symptoms in people who ate rye bread. Such symptoms could easily be confused with the effects of a magic spell.
+ep07_fateful_voyage_placard_title=A Fateful Voyage
+ep07_fateful_voyage_placard=In 1591, King James of Scotland (later of England) took a ship voyage to Denmark during which he was traumatized by very turbulent seas. The ship's captain blamed the storm on witches, and the persecution witches increased throughout James' reign.
+ep07_not_just_salem_placard_title=Not Just Salem
+ep07_not_just_salem_placard=Once the witch hysteria began in 1692, judges encouraged the accusing girls to point out witches throughout Essex County. The town of Andover alone had over 40 accused witches.
+ep07_lawsuit_from_boston_placard_title=Lawsuit from Boston
+ep07_lawsuit_from_boston_placard=In the fall of 1692, the accusing girls tested the limits of hubris by accusing an established businessman in Boston of witchcraft. Instead of pleading guilty or innocent, he filed a defamation lawsuit, claiming a large amount of money in damages. The accusations came to a complete stop soon after.
+ep07_confession_placard_title=Confession is Good for the Neck
+ep07_confession_placard=Hundreds of people accused of witchcraft escaped execution by confessing to the crime. All those who were executed denied the charges.
+;=== GLOBAL ===
+OptionsTitle=OPTIONS
+MediaHelper=<Strings:FateGame.FateHUD.HUDButtonX> Recall Flashback
+DefaultHelper=<Strings:FateGame.FateHUD.HUDButtonY> Default Values
+ViewDetails=<Strings:FateGame.FateHUD.HUDButtonA> View
+ConfirmSelection=<Strings:FateGame.FateHUD.HUDButtonA> Select
+CancelSelection=<Strings:FateGame.FateHUD.HUDButtonB> Back
+ConfirmHelper=<Strings:FateGame.FateHUD.HUDButtonA> Confirm
+CancelHelper=<Strings:FateGame.FateHUD.HUDButtonB> Back
+ExitHelper=<Strings:FateGame.FateHUD.HUDButtonB> Back
+FPHelpCancel=<Strings:FateGame.FateHUD.HUDButtonP> Exit
+pctComp=0%
+
+;===============================================================================
+; Peek Data
+;===============================================================================
+[AutoHudFillText]
+RandomName0=An awesome string goes here.
+EP02_Cassandra=Get forensics to Rex ASAP 
+EP02_Apt4A=Tenants missing: Cassandra, Joy
+EP02_Victim=Only weapons found at scene belong to Ronan
+EP04_PostIt=Body arrived at morgue: 8:14 p.m.
+EP04_Cause=Cause of Death: Pending Autopsy
+EP04_Location=Preliminary forensics -- no fibers, no suspect blood/DNA, no prints left at scene.
+EP04_Cassandra=Cassandra Foster (42): Resident of Regal Apartments. Professional psychic medium and criminal profiler; occasional consultant for the Salem Police Dept. Last seen by neighbors two weeks ago. No criminal record.
+EP04_Joy=Joy Foster (15): Her legal guardian is her mother, Cassandra Foster. Whereabouts of her father are unknown. Dropped out of Salem school system two years ago. Ran away from home. Has a number of misdemeanor convictions (juvenile): trespassing, burglary, and breaking and entering.
+EP04_Amber=Amber Alert for Joy Foster canceled. IN CUSTODY.
+EP06_Patient=<p align='center'>IRIS CAMPBELL<br />HIGH SECURITY WARD: <br />Room #216 </p>
+EP06_Electro=<p align='left'>Electroshock therapy scheduled for tonight <br /> -- ORDERLIES EN ROUTE</p>
+EP06_Diagnosis=- paranoid schizophrenia<br />- delusions<br />- hallucinations
+
+[AutoHudFillImage]
+RandomName1=
+EP06_Iris=FateUI_GameThumbnails.Tex.iris_thumbnail_photo
+
+[PeekHotspotTitles]
+RandomName0=A An awesome title goes here.
+
+; Episode 2
+EP02_Cassandra=Forensics Report to Lt. Rex
+EP02_Apt4A=Tenants Missing
+EP02_Victim=No Weapons
+
+; Episode 4
+EP04_PostIt=My Body in the Morgue
+EP04_Cause=Official Cause of Death
+EP04_Location=No Traceable Evidence
+EP04_Cassandra=Cassandra Foster
+EP04_Joy=Joy Foster
+EP04_Amber=Witness in Custody
+
+; Episode 6
+EP06_Patient=Iris Campbell's Room Number
+EP06_Electro=Electroshock Therapy
+EP06_Diagnosis=Iris Campbell's Diagnosis
+
+RandomName1=A patient taken by the hospital of Iris Campbell for their records
+EP06_Iris=Iris Campbell's Photo
+
+[PeekHotspotDescriptions]
+RandomName0=A An awesome string goes here.
+
+; Episode 2
+EP02_Cassandra=Standard procedure to notify the Lieutenant when the preliminary forensics report arrives, even if he's supposed to distance himself from the case.
+EP02_Apt4A= Missing tenants. Must be who lived in that apartment I was thrown from.
+EP02_Victim= So they haven't found any other weapons on the scene. He killed me with my own gun because he didn't have a weapon of his own. 
+
+; Episode 4
+EP04_PostIt= My body must have arrived here already. If it's in the morgue, they're probably getting ready for my autopsy. That's surreal.
+EP04_Cause= Yeah, they've gotta wait until my autopsy is completed for an OFFICIAL cause of death. Even though I fell 4-stories onto the pavement. And was shot. Seven times. In the chest.
+EP04_Location= This killer is so skilled at this point, he never would leave anything traceable behind.
+
+EP04_Cassandra= Cassandra Foster. Professional psychic. Communicates with dead relatives for clients. Last seen by neighbors two weeks ago. Salem PD is currently seeking her as a possible witness. 
+EP04_Joy=Joy Foster (15): Her legal guardian is her mother, Cassandra Foster. Whereabouts of her father are unknown. Dropped out of Salem school system two years ago. Ran away from home. Has a number of misdemeanor convictions (juvenile): trespassing, burglary, and breaking and entering.
+EP04_Amber= Amber Alert canceled. Joy Foster currently IN CUSTODY.
+
+; Episode 6
+EP06_Patient= Iris Campbell. High Security Ward: Room 216.
+EP06_Electro= Electroshock therapy scheduled for tonight.
+EP06_Diagnosis= Diagnosis: Paranoid Schizophrenia. Delusions. Hallucinations.
+
+RandomName1= A patient taken by the hospital of Iris Campbell for their records
+EP06_Iris= Iris Campbell's Photo
+
+;================================================================================
+;	Upgrade Data
+;================================================================================
+;=== TUT_PASSTHROUGH_BODY
+[Upgrade_Passthrough FateUpgradesDataProvider]
+UpgradeTitle=Pass Through
+UpgradeDescription=A ghost can pass through real world objects.
+
+[Upgrade_Possess FateUpgradesDataProvider]
+UpgradeTitle=Possess
+UpgradeDescription=Ghosts have the ability to possess living beings. The <font color="#FFB74A">Peek</font>, <font color="#FFB74A">Eavesdrop</font>, and <font color="#FFB74A">Influence</font> abilities become available to you while possessing a living being.
+
+[Upgrade_Score FateUpgradesDataProvider]
+UpgradeTitle=Investigative Skill
+UpgradeDescription=Your skill at investigations will be ranked based on the number of badges awarded to you. The more badges you acquire, the more proficient a detective you are.
+
+;=== AbilityTutorial_Peek
+[Upgrade_Peek FateUpgradesDataProvider]
+UpgradeTitle=Peek
+UpgradeDescription=Peeking through the eyes of the living allows you to see what they see in order to gather pertinent information.
+
+;=== TUT_COMBATHIDECHAIN_BODY
+[Upgrade_EscapeDemons FateUpgradesDataProvider]
+UpgradeTitle=Escaping Demons
+UpgradeDescription=You can move between hide objects to avoid demons.
+
+;=== TUT_COMBATDETECT_BODY
+[Upgrade_ApproachDemons FateUpgradesDataProvider]
+UpgradeTitle=Approaching Demons
+UpgradeDescription=Hold <Strings:FateGame.FateHUD.HUDButtonD> to see demons through walls. Approach the demon carefully.
+
+;=== TUT_COMBATEXECUTE_BODY
+[Upgrade_ExecuteDemons FateUpgradesDataProvider]
+UpgradeTitle=Executing Demons
+UpgradeDescription=You must approach the demon from behind to execute it. Hold <Strings:FateGame.FateHUD.HUDButtonF> to attempt an execution.
+
+;=== TUT_REVEAL_BODY
+[Upgrade_Reveal FateUpgradesDataProvider]
+UpgradeTitle=Reveal
+UpgradeDescription=You can <font color="#FFB74A">Reveal</font> the residue of memories imprinted in this realm.
+
+;=== TUT_TOUCH_BODY
+[Upgrade_Touch FateUpgradesDataProvider]
+UpgradeTitle=Touch
+UpgradeDescription=You can receive psychic flashes from certain objects by pinpointing sounds denoting the strongest psychic energy.
+
+;=== TUT_CATCLIMB_BODY
+[Upgrade_Cat FateUpgradesDataProvider]
+UpgradeTitle=Cat
+UpgradeDescription=Use <Strings:FateGame.FateHUD.HUDButtonK> and hold <Strings:FateGame.FateHUD.HUDBUttonE> to run while possessing the cat. Some ledges can be jumped onto by running up to them.
+
+;=== TUT_MANIPULATE_BODY
+[Upgrade_Malfunction FateUpgradesDataProvider]
+UpgradeTitle=Poltergeist
+UpgradeDescription=Poltergeist objects to manipulate living people.
+
+;=== TUT_COMBATDISTRACT_BODY
+[Upgrade_DistractDemons FateUpgradesDataProvider]
+UpgradeTitle=Distracting Demons
+UpgradeDescription=Some objects can be activated to <font color="#FFB74A">distract</font> demons. This draws the demon's attention and allows you to sneak past them unnoticed. Using the ravens will <font color="#FFB74A">distract</font> the demons.
+
+;=== TUT_TELEPORT_BODY
+[Upgrade_Teleport FateUpgradesDataProvider]
+UpgradeTitle=Teleport
+UpgradeDescription=Hold <Strings:FateGame.FateHUD.HUDButtonC> to display a destination marker. Move the marker with <Strings:FateGame.FateHUD.HUDBUttonL>. Release <Strings:FateGame.FateHUD.HUDButtonC> to teleport.
+
+;=== Ep06Tutorial_Remove1
+[Upgrade_Remove FateUpgradesDataProvider]
+UpgradeTitle=Remove
+UpgradeDescription=Similar to <font color="#FFB74A">Reveal</font>, you can also <font color="#FFB74A">Remove</font> some vestiges, which can help you reach areas once blocked.
+
+;=== cut upgrades ===
+[Upgrade_WrongAnswerPenaltyReduction FateUpgradesDataProvider]
+UpgradeTitle=Investigation Penalty Reduction
+UpgradeDescription=Reduced penalty for wrong investigation answer
+
+[Upgrade_DetectPossessable FateUpgradesDataProvider]
+UpgradeTitle=Detect Possession
+UpgradeDescription=Ability to detect enitity you can possess
+
+[Upgrade_DetectDirectionCone FateUpgradesDataProvider]
+UpgradeTitle=Detect Demon View
+UpgradeDescription=Show demon view cone in detect mode
+
+[Upgrade_DetectCollectible FateUpgradesDataProvider]
+UpgradeTitle=Detect Collectible
+UpgradeDescription=Ability to detect collectibles
+
+[Upgrade_DetectMalfunction FateUpgradesDataProvider]
+UpgradeTitle=Detect Poltergeist
+UpgradeDescription=Ability to detect poltergeist objects
+
+[Upgrade_DetectRange FateUpgradesDataProvider]
+UpgradeTitle=Detect Range
+UpgradeDescription=Increased detection range
+
+[Upgrade_PossessionRange FateUpgradesDataProvider]
+UpgradeTitle=Possession Range
+UpgradeDescription=Ability to possess an entity from a farther distance
+
+[Upgrade_MalfunctionRange FateUpgradesDataProvider]
+UpgradeTitle=Poltergeist Range
+UpgradeDescription=Increased range for poltergeist
+
+[Upgrade_TeleportRange FateUpgradesDataProvider]
+UpgradeTitle=Teleport Range
+UpgradeDescription=teleport range increased
+
+[Upgrade_TeleportChargeTime FateUpgradesDataProvider]
+UpgradeTitle=Teleport Charge Time
+UpgradeDescription=teleport charge time decreased
+
+[Upgrade_DistractDuration FateUpgradesDataProvider]
+UpgradeTitle=Distraction Boost
+UpgradeDescription=Increase the duration of Distraction objects
+
+[Upgrade_KilledByDemonPenaltyReduction FateUpgradesDataProvider]
+UpgradeTitle=Demon Penalty Reduction
+UpgradeDescription=Reduced penalty for death by a demon
+
+[Upgrade_KilledByHandsPenaltyReduction FateUpgradesDataProvider]
+UpgradeTitle=Hands Penalty Reduction
+UpgradeDescription=Reduced penalty for death by Hands
+
+[Upgrade_DetectMode FateUpgradesDataProvider]
+UpgradeTitle=I NEED TITLE
+UpgradeDescription=I NEED DESC
+
+[Upgrade_ActivateAcquired FateUpgradesDataProvider]
+UpgradeTitle=Improved Contact Range
+UpgradeDescription=Increase your Contact range by lots
+
+[Upgrade_Deactivate FateUpgradesDataProvider]
+UpgradeTitle=Deactive
+UpgradeDescription=Stop the motion of ghost objects
+
+;================================================================================
+;	Collectible Data
+;================================================================================
+
+[CollectibleCategory]
+GhostGraffiti=Ghost Girl's Messages
+JuliaDiary=Julia's Thoughts
+BellKiller=Info About My Killer
+HistoricalMarker=Salem's History
+WitchTrial=Witch Trial History
+KnowledgeOfAfterlife=Afterlife Lore
+Ronan=My Life
+Rex=Rex's Thoughts
+Baxter=Truth About Baxter
+Cassandra=Profiler's Memories
+
+;------------------------Julia Notes------------------------
+;Apartments
+[JuliaNote_Apartment_1 FateCollectibleDataProvider]
+CollectibleTitle=Lillian and Lillian
+CollectibleDescription=Every time Ronan says "Lillian," I don't know if he's talking about his mother or his gun. It complicates things that the gun was a gift from his mother, and then he named it after her. Normal couples don't deal with stuff like this.
+
+[JuliaNote_Apartment_2 FateCollectibleDataProvider]
+CollectibleTitle=Meeting Ronan's Parents
+CollectibleDescription=It's usually the engaged people who are nervous about meeting the parents of their intended. But I was looking forward to it, and Ronan's parents were nervous, stumbling all over themselves to make a good impression. Ronan's dad was all thumbs, and really quiet, like he was repressing his own crude nature. It was sweet, though. And Lillian was a rough gem. Such a good heart. I hope they understand how much I adore them.
+
+;Church
+[JuliaNote_Church_1 FateCollectibleDataProvider]
+CollectibleTitle=Ronan's Fedora
+CollectibleDescription=We watched an old black and white gangster movie marathon together, night before last. I couldn't believe he'd never seen them. I loved the romantic parts, he loved the tough guy parts. When I bought him the fedora the next day he looked confused but adopted it so quickly. It's just part of him now. I don't think he'll ever take it off.
+
+[JuliaNote_Church_2 FateCollectibleDataProvider]
+CollectibleTitle=Second Time's a Charm
+CollectibleDescription=I asked him to ask me again. I was lucky he hadn't left me after I never answered his first proposal. He must really love me. He smirked and got down on one knee, kneeling right in a dirty puddle on the street. He didn't care, because he knew what this meant. I'd already made up my mind, finally. He grabbed my hand and said, "Will you..." and I just said "Yes!" Didn't even let him get to the part about "...marry me." We just knew. And we laughed. That was a very good sign.
+
+[JuliaNote_Church_3 FateCollectibleDataProvider]
+CollectibleTitle=Can't Stop Loving Him
+CollectibleDescription=The man is who he is. I can't help myself. I try to stay away, to be sensible, to consider someone I could actually share a normal life with. But I find myself thinking of Ronan all the time. And I can't stop. Can't. This is it. This is what real love is.
+
+[JuliaNote_Church_4 FateCollectibleDataProvider]
+CollectibleTitle=Sanctuary
+CollectibleDescription=Ronan isn't religious, and neither am I, but I'm starting to get through to him about the sense of tradition that comes from a place like St. Benedict. It was a breath of fresh air to be there today. That Father McCauley, he's doing such fine work in the community. A real inspiration that one. All the things I've done with troubled young people pales in comparison to what McCauley has done. If there's such a thing as a living saint, he's got to qualify.
+
+;Police Station
+[JuliaNote_PoliceStation_1 FateCollectibleDataProvider]
+CollectibleTitle=Plain Clothes Cop
+CollectibleDescription=It was quite a trick Rex pulled, advancing Ronan to detective without making him spend much time as a beat cop. He convinced the captain and the commissioner that Ronan's street smarts would make him most effective as a plain-clothes cop. Ronan was very relieved.
+
+[JuliaNote_PoliceStation_2 FateCollectibleDataProvider]
+CollectibleTitle=Ronan Gets His Badge
+CollectibleDescription=Big day. I never thought this would happen. Between Ronan actually going through with this, and Rex pulling off the paperwork and "managing" Ronan's past, so much could go wrong. But it happened. And my man has a badge now. Looks good on him. And he loves it. I think his swagger just got even bigger. God, I love a guy in uniform.
+
+[JuliaNote_PoliceStation_3 FateCollectibleDataProvider]
+CollectibleTitle=Ronan's Trouble with the Law
+CollectibleDescription=I always knew there had been trouble, but I didn't know his official arrest record was that extensive. Much worse than I thought. Felony after felony. Going back to childhood. It's like his life is already ruined. How can I join my life with his?
+
+[JuliaNote_PoliceStation_4 FateCollectibleDataProvider]
+CollectibleTitle=Visit to the Station
+CollectibleDescription=I used to go visit Rex down at the station, but it's been years. So when I went with Ronan today it was like seeing the place in a whole new light. I was struck by a room they've got dedicated to the Bell Killer case. Everything they know, or even guess might be related, it's in that room. The strange energy of the people coming in and out of that room, you'd think there was some religious observance going on in there. I've never seen anything like it.
+
+;Graveyard
+[JuliaNote_Graveyard_1 FateCollectibleDataProvider]
+CollectibleTitle=Meaning Behind "Cheated Death"
+CollectibleDescription=I had to ask about that grim reaper tattoo. I know it says "Cheated Death" right on it, but I didn't know how. Or why. Then he showed me the scar. Getting stabbed between the ribs like that could have easily been fatal. It's a miracle he's alive. And it didn't stop him from stealing again. He'll never learn. Why do I like that?
+
+[JuliaNote_Graveyard_2 FateCollectibleDataProvider]
+CollectibleTitle=New Roses Tattoo
+CollectibleDescription=Something I wasn't expecting: a new tattoo on Ronan. It's nice that this one isn't about a crime, or some violence. It's about me, in fact. Us, really. Two intertwined roses right over his heart. I guess he's in this relationship for good. Kinda crazy he put it over the tattoo about his parents. 
+
+[JuliaNote_Graveyard_3 FateCollectibleDataProvider]
+CollectibleTitle=New Justice Tattoo
+CollectibleDescription=Another tattoo on his back. Another woman -- but fortunately, only an abstract one. Lady Justice, with the scales, but without the blindfold. I asked him what it meant and for the first time, he said he didn't want to talk about it. I can only guess that he had some traumatic "justice isn't blind" moment. Maybe he'll open up later.
+
+[JuliaNote_Graveyard_4 FateCollectibleDataProvider]
+CollectibleTitle=Why Ronan Became a Cop
+CollectibleDescription=Ronan was unusually philosophical today. He doesn't usually say these kinds of things, but he kept going on about karma, and how he needed to redeem himself from some past misdeeds. I'm assuming he's talking about the crimes in his past, and that's why he needs to become a cop. "To atone," he said. It was the only way he could see fixing his life.
+
+[JuliaNote_Graveyard_5 FateCollectibleDataProvider]
+CollectibleTitle=Rex on Ronan's Record
+CollectibleDescription=I told Rex about what Ronan told me, about the criminal past. He looked concerned but not for my safety. He just knows how tough it is to put a life together after building a rap sheet. Even if you're completely reformed people don't give you a chance. Hearing this gave me a new sympathy for Ronan. He's working so hard to make a life for himself. I will have to think about this carefully.
+
+[JuliaNote_Graveyard_6 FateCollectibleDataProvider]
+CollectibleTitle=Smokin' Ronan
+CollectibleDescription=Those cancer sticks are going to drive Ronan to an early grave. I know it's something he enjoys, but I had to confront him today. I said, if you care about living into old age with me, you'll give up these damned things. He said he'd given up plenty for me, and that should be enough. Not exactly the most sensitive reply. But Ronan is Ronan. And I think he never imagined he would grow to "old age". Not with the life he lives.
+
+[JuliaNote_Graveyard_7 FateCollectibleDataProvider]
+CollectibleTitle=Reckless Ronan
+CollectibleDescription=I suppose I should expect it. A man with that many tattoos isn't afraid of pain, and isn't afraid of doing something today he'll regret tomorrow. But if I'm going to be attached to him, I need to have some assurance that he cares if he lives or dies. I hear stories of the chances he takes, and I hope he's just trying to impress me. Because, if not, one of these days, he's going to barge into a situation and come out in a box.
+
+[JuliaNote_Graveyard_8 FateCollectibleDataProvider]
+CollectibleTitle=A Stroll Through the Graveyard
+CollectibleDescription=Graveyards are fascinating places for me, especially the old parts. I suppose it's like the museum. Ronan, like a champ, came with me, and listened patiently while I blathered on about colonial governors who were buried here, about the mass of graves from the plague victims of the 1660s, of the yellow fever that struck down so many canal workers a century ago. So much life and death has happened in this town. And what a peaceful place to get perspective on all of it.
+
+;Asylum
+[JuliaNote_Asylum_1 FateCollectibleDataProvider]
+CollectibleTitle=Hospital Support
+CollectibleDescription=Ronan was so good to come along. I know it's been hard for him, dealing with my mood swings. I think there's something serious going on in my head, and I know he suffers the consequences along with me. But to be so supportive, to be my rock: that takes a real man. I will get through this. I will make this all worth the struggle.
+
+[JuliaNote_Asylum_2 FateCollectibleDataProvider]
+CollectibleTitle=Seeking Advice from Rex
+CollectibleDescription=I asked Rex what he thought about Ronan's proposal, and he just gave me a big smile. He's always liked Ronan; I think he was just surprised the guy would do something as conventional and respectable as propose marriage. But he took it as a good sign. I think I should, too.
+
+;Museum
+[JuliaNote_Museum_1 FateCollectibleDataProvider]
+CollectibleTitle=Ronan Meets Rex
+CollectibleDescription=I was so nervous. My rogue, ex-con boyfriend meets my cop brother: it's a situation that's bound to have sparks, right? But it's like they were birds of a feather. I've never seen two men understand each other so naturally. I think this is going to work out fine.
+
+[JuliaNote_Museum_2 FateCollectibleDataProvider]
+CollectibleTitle=Museum Date
+CollectibleDescription=Went to the history museum with Ronan again. He's not much of a history buff, but he knows I am, and he's so sweet to come with me. Ominous as it may be, I love that this little town has so much gravitas to it, that people have lived here for centuries, that helps me feel rooted to this place.
+
+;House
+[JuliaNote_House_1 FateCollectibleDataProvider]
+CollectibleTitle=Fight with Ronan
+CollectibleDescription=Sometimes that man can be an insensitive beast. I know he's got pressures at work, but home is the place where you let go of all those things. It'll be better tomorrow, I know. But for now... I'm done thinking about it.
+
+[JuliaNote_House_2 FateCollectibleDataProvider]
+CollectibleTitle=Pondering the Proposal
+CollectibleDescription=What stopped me from saying yes to Ronan? Maybe it's marriage in general. I always thought I'd just be an independent woman in this world. I may not have processed this possibility enough. But I can't let him go. Can't.
+
+[JuliaNote_House_3 FateCollectibleDataProvider]
+CollectibleTitle=Life, and After
+CollectibleDescription=I asked Ronan today if he believed we go on after we die. He wondered if I meant like heaven, or like ghosts. I told him I meant ghosts, and he just laughed and didn't say anything. I'm going to take that as a "No".
+
+[JuliaNote_House_4 FateCollectibleDataProvider]
+CollectibleTitle=Ronan the Stranger
+CollectibleDescription=It's like I don't even know him. And I felt so close, but to a man in my imagination. I would think that something like a criminal record should really come up earlier in a relationship. It's not even his past that is keeping me away now. It's that he didn't tell me right away. He said his tattoos made it obvious, but I don't know. Not obvious enough, I guess. It might be too late for us.
+
+;Salem
+[JuliaNote_Salem_1 FateCollectibleDataProvider]
+CollectibleTitle=Meaning of Dollar Tattoo
+CollectibleDescription=It's strange to be with a man who wears his life story on his skin. I traced my fingers over a dollar sign with fire around it. I had no idea what it meant. He told me he got it from his own father, after he stole money for the first time. Commemorating the theft, like his father was proud of him. Having him admit to a crime like that was a bit of a shock, I'll admit. But at least he's self-aware.
+
+[JuliaNote_Salem_2 FateCollectibleDataProvider]
+CollectibleTitle=That Car Tattoo
+CollectibleDescription=I didn't even have to ask about the car-stealing tattoo. I hate it. It's garish, crude, common. He can sense my disapproval. But I suppose it's too late. All tattoos come with the danger of regret.
+
+[JuliaNote_Salem_3 FateCollectibleDataProvider]
+CollectibleTitle=The Day We Met
+CollectibleDescription=I still remember the first time I laid eyes on that man. Ronan had all that bad boy swagger, and I admit I liked it, but what I liked even more was the heart underneath the facade that he couldn't hide. He was a guy from a rough neighborhood, but it hadn't hardened him as much as he let on. 
+
+[JuliaNote_Salem_4 FateCollectibleDataProvider]
+CollectibleTitle=Harassed by Baxter
+CollectibleDescription=Rough day at work for my man. It took a while for him to be able to talk about it, but this Baxter fellow seems to be completely hostile toward Ronan, and there's nothing he can do about it. It's a mystery why there's so much animosity. Ronan has never done anything to offend him. But Baxter decided what kind of person Ronan was, and there's no convincing him otherwise. You can't teach some people.
+
+[JuliaNote_Salem_5 FateCollectibleDataProvider]
+CollectibleTitle=Salem Feels Dangerous
+CollectibleDescription=Salem is supposed to be a quiet place, the kind of place where you can escape the problems of a big city. But it's getting to where I don't feel safe walking outside at night here any more. I talked with Ronan about it, and he tries to assure me that he's the most dangerous guy in this town. But the bravado doesn't help much. Something is sick about this place.
+
+[JuliaNote_Salem_6 FateCollectibleDataProvider]
+CollectibleTitle=Ronan Pops the Question
+CollectibleDescription=Today he asked. And I honestly didn't know what to say. I want to be with him. I love him. But when he asked to marry me, I found myself unable to say anything, like my voice was frozen. And he just knelt there, my silence crushing him. And then he got up. It was five minutes before I could tell him I needed to think. But have I blown it now?
+
+[JuliaNote_Salem_7 FateCollectibleDataProvider]
+CollectibleTitle=Our Little Town
+CollectibleDescription=Ronan and I talked about this sleepy little town, and whether we both wanted to stay. I kind of thought he'd say we should move to Boston some day, or even New York. But he's happy here. There's something about knowing every street corner, every brick in a place. I was relieved. I think we'll be in Salem until we die.
+
+[JuliaNote_Salem_8 FateCollectibleDataProvider]
+CollectibleTitle=Ronan's Childhood
+CollectibleDescription=Ronan's parents really sound...unstable. It must have been really difficult for him, growing up and feeling pressure to follow the unstable, criminal paths his parents walked. And now he's my diamond in the rough. Such a sweet soul, and strong enough to keep its sweetness with everything his parents put him through. It's rare someone with a legitimate reason to be frustrated with his parents, and the way they raised him, never once complained about it. He's such a better person than anyone realizes.
+
+[JuliaNote_Salem_9 FateCollectibleDataProvider]
+CollectibleTitle=Ronan's Teens
+CollectibleDescription=I don't know anyone who had easy teenage years, so of course Ronan's would be even more troublesome. He looks different when he talks about that period. His eyes go down, like they can't meet my face. I think he feels a lot of shame about what a hard time he had in school, and with other kids in those years. But hearing about all that hardship just endears me to him more.
+
+[JuliaNote_Salem_10 FateCollectibleDataProvider]
+CollectibleTitle=Family of Three
+CollectibleDescription=Family is what you're given, and also what you make it. Had such a lovely dinner with Rex and Ronan, the two men in my life. What are the chances that these two guys are going to be the best of friends, like brothers. They can really be themselves around each other, and I get to see a different side of each of them. I am so grateful.
+
+[JuliaNote_Salem_11 FateCollectibleDataProvider]
+CollectibleTitle=Escorted by a Knight
+CollectibleDescription=And for once, I felt safe out at night. All the stories he told me about being the most dangerous man in Salem, they felt true. No one could touch us. Because no one could touch him, and I was with him. Am with him. Will be with him. I know it.
+
+[JuliaNote_Salem_12 FateCollectibleDataProvider]
+CollectibleTitle=Day at the Beach
+CollectibleDescription=The pictures we took at the beach came out surprisingly well, considering it was almost dark. The one I got of Ronan just as the sun was setting was brilliant. It wasn't much for catching Ronan's features, but my, what a silhouette that man cuts. He makes everything around him look good. Salem could use that shot to sell itself as a beach resort.
+
+;------------------------Bell Killer------------------------
+;Apartments
+[BellKiller_Apartment_1 FateCollectibleDataProvider]
+CollectibleTitle=News Article # 1
+CollectibleDescription=Though the City of Salem has seen its rate of violent deaths increase sharply in the past few months, the Salem Police Department is unwilling to state officially that the deaths are connected. "It's been a rough couple of months," said SPD spokesperson Ingrid Larsen, "but it would be irresponsible to jump to conclusions about any of these deaths, much less a connection between them. We are investigating each of these thoroughly, and making judgments based purely on the evidence." 
+
+[BellKiller_Apartment_2 FateCollectibleDataProvider]
+CollectibleTitle=Warning Poster
+CollectibleDescription=While police are not pointing to a serial killer, in the face of a string of deaths they are advising people to stay home at night and to keep doors locked while at home.
+
+;Police Station
+[BellKiller_PoliceStation_1 FateCollectibleDataProvider]
+CollectibleTitle=K. Douglas Personal Info
+CollectibleDescription=Karen Marie Douglas. Female, 37 years of age, accountant, unmarried. No criminal record, no violent relationships. Socially known for Wednesday night Ouija board parties.
+
+[BellKiller_PoliceStation_2 FateCollectibleDataProvider]
+CollectibleTitle=K. Douglas Police Progress
+CollectibleDescription=Virtually no evidence at the scene of foul play, except bell symbol. No prints, no DNA, no immediate suspects.
+
+[BellKiller_PoliceStation_3 FateCollectibleDataProvider]
+CollectibleTitle=C. Nelson Personal Info
+CollectibleDescription=Claire Anna Nelson. Female, 20 years old. Student. 
+
+[BellKiller_PoliceStation_4 FateCollectibleDataProvider]
+CollectibleTitle=C. Nelson Police Progress
+CollectibleDescription=There are still no suspects in the case. Accident has not been ruled out, but the only evidence of foul play was a bell symbol drawn with a felt pen. No prints on the pen.
+
+[BellKiller_PoliceStation_5 FateCollectibleDataProvider]
+CollectibleTitle=A. Grace Personal Info
+CollectibleDescription=Anne Grace (no legal middle name). Female, 22 years old. No immediate family. Publicly went by the name of "Madame Agatha," a novelty fortune teller.
+
+[BellKiller_PoliceStation_6 FateCollectibleDataProvider]
+CollectibleTitle=Status A. Grace Police Progress
+CollectibleDescription=Another case of a seeming accident, except for the bell symbol, drawn by a gloved finger in the dust on the window.
+
+[BellKiller_PoliceStation_7 FateCollectibleDataProvider]
+CollectibleTitle=G. Soderberg Personal Info
+CollectibleDescription=Greta Soderberg. Female, 17 years old. Death occurred one week before high school graduation.
+
+[BellKiller_PoliceStation_8 FateCollectibleDataProvider]
+CollectibleTitle=G. Soderberg Police Progress
+CollectibleDescription=The rocks in her pockets could point to suicide, or a dare by classmates. There's no evidence of violence, and no current suspects.
+
+[BellKiller_PoliceStation_9 FateCollectibleDataProvider]
+CollectibleTitle=Map of Killings
+CollectibleDescription=We are exploring the possibility of a connection between the deaths listed on the map. Do not make public comment on the connection until officially authorized.
+
+[BellKiller_PoliceStation_10 FateCollectibleDataProvider]
+CollectibleTitle=Missing Persons Report
+CollectibleDescription=Jennifer Gelbach, female, white, slim build. Last seen by friends in Ashland Hill Cemetery, after a party with fellow cheerleaders. Missing two days.
+
+[BellKiller_PoliceStation_11 FateCollectibleDataProvider]
+CollectibleTitle=Witness Description of Clothing
+CollectibleDescription=Witness said she saw a man in a dark hoodie, matching the public description. Dark pants and shoes. Did not get a look at his face.
+
+[BellKiller_PoliceStation_12 FateCollectibleDataProvider]
+CollectibleTitle=Suspect Released
+CollectibleDescription=Detained young male with hooded sweatshirt. Released after rock solid alibi.
+
+[BellKiller_PoliceStation_13 FateCollectibleDataProvider]
+CollectibleTitle=Killer's Profile
+CollectibleDescription=Suspect is male, likely without immediate family. Able to move about the city freely. Only spotted a handful of times near the crimes.
+
+;Graveyard
+[BellKiller_Graveyard_1 FateCollectibleDataProvider]
+CollectibleTitle=Spray-Painted Graffiti
+CollectibleDescription=Bell Killer graffiti is unlikely the work of the killer himself. Refer danger of cult status to community relations officer.
+
+;Asylum
+[BellKiller_Asylum_1 FateCollectibleDataProvider]
+CollectibleTitle=Tabloid Article # 1
+CollectibleDescription=A bizarre death at Lux Aeterna Mental Hospital in Salem may be connected to a string of murders throughout the town. A source confirms that a female mental patient was found dead, strangled with a cloth bathrobe belt. It might be the first of the recent murders to be committed in such a secure area. "It means no one is safe, anywhere!" said a terrified woman who had spoken directly to a witness. "I heard there were all kinds of drawings on the wall of her cell, and that bell symbol might have been there. I'm sure it was him!"
+
+[BellKiller_Asylum_2 FateCollectibleDataProvider]
+CollectibleTitle=Tabloid Article # 2
+CollectibleDescription=In a shocking new discovery, our staff has found compelling evidence that recent brutal murders in Salem repeat another unsolved killing spree from 1972-73. Like the current spree, the killings were all unconventional, bizarre, and unsolved. And they all bore the mark of a bell. Not as prominently as recent murders, but definitely a similar "signature" style mark. While Salem Police were unwilling to comment on any relationship to their cold case file, the evidence is overwhelming that a serial killer has returned to Salem to wreak a new reign of terror, or a copycat killer has done his research.
+
+[BellKiller_Asylum_3 FateCollectibleDataProvider]
+CollectibleTitle=News Article # 5
+CollectibleDescription=In a Salem Police Department news briefing yesterday, department spokesperson Ingrid Larsen confirmed that there has been no suspect arrested, and that there are no new leads in the case. "While we urge the citizens of Salem to be calm and to carry on with their normal lives," said Detective Larsen, "we also encourage people to come forward with any evidence that may be helpful in this case. It is up to all of us to work together and keep our community safe."
+
+[BellKiller_Asylum_4 FateCollectibleDataProvider]
+CollectibleTitle=News Article # 6
+CollectibleDescription=Following a strident editorial on these very pages that questioned the ability of the Salem Police Department to competently investigate the "Bell Killer" case, lead investigator Lieutenant Javier "Rex" Reyes announced that six additional officers are being assigned exclusively to the case. While unavailable for direct comment, Reyes was quoted in a recent SPD press release as saying, "In a department of this size, this represents an enormously significant shift of resources, which should reassure citizens of the gravity of this case and our resolve to bring it to a conclusion."
+
+[BellKiller_Asylum_5 FateCollectibleDataProvider]
+CollectibleTitle=Tabloid Article # 3
+CollectibleDescription=No one has been able to solve the mystery of the "Bell Killer" in Salem. Not even the mystery of the symbol itself! Since there seems to be no bell at the scene of each crime, could it be that the killer is leaving an "autograph" of sorts, a statement of identity? If it has to do with his origins, the logical conclusion would be that the killer originally hails from Philadelphia, another city rich in history, and home of the most famous bell in America. But are police willing to consider this bold approach, if it means solving the case and saving dozens of lives?
+
+;House
+[BellKiller_House_1 FateCollectibleDataProvider]
+CollectibleTitle=Poem 1
+CollectibleDescription="She who does the devil's dance/Shall drop and crack and sway/And jig upon the rope perchance/The devil's dues to pay."
+
+[BellKiller_House_2 FateCollectibleDataProvider]
+CollectibleTitle=Poem 2
+CollectibleDescription="Unnatural bridge of ghost and flesh/You harvest souls as though a friend/You cut with scythe, with pitchfork thresh/Until you meet your righteous end."
+
+[BellKiller_House_3 FateCollectibleDataProvider]
+CollectibleTitle=Poem 3
+CollectibleDescription="Let man beware who keeps so foul/A witch from a harm beneath his wing/She casts her spell upon his soul/And wreaks damnation's reckoning."
+
+[BellKiller_House_4 FateCollectibleDataProvider]
+CollectibleTitle=Poem 4
+CollectibleDescription="To rid the land of nature's guilt/Through exercise of power/Requires more vigilance than thou wilt/'Tis always judgment hour." 
+
+;Salem
+[BellKiller_Salem_1 FateCollectibleDataProvider]
+CollectibleTitle=K. Douglas Cause of Death
+CollectibleDescription=Victim was hanged from ceiling fan. Possible suicide, but no note. Bell symbol raises possibility of murder. 
+
+[BellKiller_Salem_2 FateCollectibleDataProvider]
+CollectibleTitle=K. Douglas Family Photo
+CollectibleDescription=She would never kill herself. She was happy with her life, had plenty of friends. Someone must have done this to her. They must have.
+
+[BellKiller_Salem_3 FateCollectibleDataProvider]
+CollectibleTitle=C. Nelson Cause of Death
+CollectibleDescription=Cause of death was burn shock. Kerosene from an oil lamp covered front of clothing, hands and face. Likely a large spill, then ignited by a nearby flame.
+
+[BellKiller_Salem_4 FateCollectibleDataProvider]
+CollectibleTitle=C. Nelson Family Photo
+CollectibleDescription=We were nervous about the amount of candles and oil lamps Claire had in the house. She loved the dim light, especially in her séances. She didn't take them seriously. She just wanted to talk to dead celebrities.
+
+[BellKiller_Salem_5 FateCollectibleDataProvider]
+CollectibleTitle=A. Grace Cause of Death
+CollectibleDescription=Victim died of massive blunt trauma when the bookshelf in her shop collapsed on top of her.
+
+[BellKiller_Salem_6 FateCollectibleDataProvider]
+CollectibleTitle=A. Grace Publicity Photo
+CollectibleDescription=Publicity photo of victim. A minor tribute was held a few days later by her customers and friends.
+
+[BellKiller_Salem_8 FateCollectibleDataProvider]
+CollectibleTitle=G. Soderberg Family Photo
+CollectibleDescription=She had so much potential. This is a terrible shock, especially now. She had been accepted to Smith College, and was all prepared for the move.
+
+[BellKiller_Salem_9 FateCollectibleDataProvider]
+CollectibleTitle=Chalk Bell Symbol
+CollectibleDescription=Detectives are trying to find any possible connection to the bell symbol: people named Bell, literary references to bells, anything having to do with a bell.
+
+[BellKiller_Salem_10 FateCollectibleDataProvider]
+CollectibleTitle=Baxter's Official Comment
+CollectibleDescription=Unfortunately, we haven't made any arrests. We don't have any suspects. That's why we strongly encourage the people of Salem to contact the police with any possible leads. This is going to take the cooperation of the entire community.
+
+[BellKiller_Salem_11 FateCollectibleDataProvider]
+CollectibleTitle=News Article # 2
+CollectibleDescription=Salem Police have still not made an official connection among the recent violent deaths, community speculation is increasing that this is the work of a single killer. In the absence of other connecting clues, the consistent thread is the strange, bell-shaped symbol found at many of these crime scenes. No one has even the remotest theory on the meaning of the symbol, but this "Bell Killer" may have a personal reason for leaving this insignia.
+
+[BellKiller_Salem_13 FateCollectibleDataProvider]
+CollectibleTitle=News Article # 3
+CollectibleDescription=While the Salem Police Department still resists officially connecting the recent killings, they have completely failed to address the strange manner of each murder. Where the primary cause of violent death in New England, as well as the rest of the United States, is gunshot wounds, none of the recent killings have involved gunfire. Are deaths from burns or asphyxiation somehow on the rise? Or is there a killer with a bizarre motive exercising a twisted method of operation in all of them?
+
+[BellKiller_Salem_14 FateCollectibleDataProvider]
+CollectibleTitle=News Article # 4
+CollectibleDescription= "The FBI can get involved to support local law enforcement if it is clearly established that there is a serial killer." The Salem Police Department had no statement on the FBI's announcement at press time, but has continually refused to describe the deaths as the work of a serial killer. "There's no sense getting the town hysterical over something that may not be true," SPD spokeswoman Ingrid Larsen said in an earlier statement on the case.
+
+[BellKiller_Salem_15 FateCollectibleDataProvider]
+CollectibleTitle=Witness View of Eyes
+CollectibleDescription=Witness only saw the suspect's face briefly. Much of face obscured, but suspect appeared to be white male with blue eyes.
+
+[BellKiller_Salem_16 FateCollectibleDataProvider]
+CollectibleTitle=Witness Trauma Report
+CollectibleDescription=Witness immediately moved to trauma counseling after discovering the badly burned body.
+
+;------------------------Witch Trial------------------------
+
+;Museum
+[WitchTrial_Museum_1 FateCollectibleDataProvider]
+CollectibleTitle=Book of Engravings
+CollectibleDescription=William Pyne’s book of color engravings, The Costume of Great Britain, shows a rotating pillory that held four people at once, as they walked around a post, like mules at a grinding mill.
+
+[WitchTrial_Museum_4 FateCollectibleDataProvider]
+CollectibleTitle=Prayer Book
+CollectibleDescription=The Lord’s Prayer test: It was believed that the devil would never let one of his minions say all the words to the Christian “Lord’s Prayer.” The accused were asked to recite it in full, and some of them, through merely forgetting some of the words, would find themselves in deep legal trouble.
+
+;Salem
+[WitchTrial_Salem_1 FateCollectibleDataProvider]
+CollectibleTitle=Judgment House Plaque
+CollectibleDescription=Known as Judgment House. The former residence of Judge John Hathorne (1641-1717), who at times held court in his own parlor room. He kept the accused locked in his cellar, as was the custom in colonial times. His unfortunate role in the witch trials of 1692 became a permanent blotch on his name.
+
+[WitchTrial_Salem_3 FateCollectibleDataProvider]
+CollectibleTitle=Witch Trial History Plaque
+CollectibleDescription=The Salem witch trials ended in 1693, however witch trials continued with legal sanction in Europe as late as 1750.
+
+[WitchTrial_Salem_5 FateCollectibleDataProvider]
+CollectibleTitle=First Witch Execution Plaque
+CollectibleDescription=The first person hanged at Gallows Hill was Bridget Bishop, who claimed that "I am as innocent as the child unborn" when presented with the charge of witchcraft.
+
+[WitchTrial_Salem_6 FateCollectibleDataProvider]
+CollectibleTitle=German Witch Trial
+CollectibleDescription=During the European witch hunts, Germany executed between 50,000 and 80,000 people accused of being witches, of whom, roughly 80% were women.
+
+[WitchTrial_Salem_7 FateCollectibleDataProvider]
+CollectibleTitle=Medieval Witch Book
+CollectibleDescription=The Malleus Maleficarum, or Hammer of the Witches, published in 1487, argued for the existence of witches, the nature and genesis of their powers, and how best to prosecute them.
+
+[WitchTrial_Salem_8 FateCollectibleDataProvider]
+CollectibleTitle=Witchcraft Superstition Plaque
+CollectibleDescription=Persecution of witches was not common in Europe between the fall of Rome and the Protestant Reformation. Numerous laws explicitly forbade condemning people as witches or burning people for witchcraft. This stemmed from the notion that the very belief in witchcraft was superstitious.
+
+;House
+[WitchTrial_House_1 FateCollectibleDataProvider]
+CollectibleTitle=Judge's Diary
+CollectibleDescription=February 4, 1693. The witches are all released, and Governor Phipps will not permit further prosecution. Yet it is this girl I fear most. I did threaten her with pressing, and with glee she did tell me of the tortures of her own father, who pressed and ducked her unto drowning, would she not accuse his enemies. So I am not the first man to use this creature, and she is not afeared of my rebukes. Those who see the spirits of unnatural worlds are as conjurers to her, and she will not be dissuaded in her pursuit of them. She must be destroyed by any available measure of the law.
+
+;------------------------Historical Markers------------------------
+[Historical_Church_1 FateCollectibleDataProvider]
+CollectibleTitle=Rectory Dedication Plaque
+CollectibleDescription=Here, rising as a mythical phoenix, we consecrate this rectory in the year 1902.
+
+[Historical_Church_2 FateCollectibleDataProvider]
+CollectibleTitle=Organ Dedication Plaque
+CollectibleDescription=This organ, rebuilt in 1919, is dedicated to the souls of this parish lost in The Great War.
+
+[Historical_Church_3 FateCollectibleDataProvider]
+CollectibleTitle=Burned Rectory Plaque
+CollectibleDescription=Near this spot, the original St. Benedict's rectory was lost to flames in 1901.
+
+[Historical_PoliceStation_1 FateCollectibleDataProvider]
+CollectibleTitle=1775 Fortress Plaque
+CollectibleDescription=In this place stood a noble fortress against the forces of the British Crown, erected in 1775.
+
+[Historical_PoliceStation_2 FateCollectibleDataProvider]
+CollectibleTitle=Forensic Facility Plaque
+CollectibleDescription=In grateful recognition of a generous anonymous citizen of Salem, who allowed this forensic facility to be built and better serve the people of this city.
+
+[Historical_PoliceStation_3 FateCollectibleDataProvider]
+CollectibleTitle=1777 Battle Plaque
+CollectibleDescription=On this spot in January, 1777, the brave soldiers of the Continental Army, greatly outnumbered, held off British forces for three days until relief arrived from Boston.
+
+[Historical_PoliceStation_4 FateCollectibleDataProvider]
+CollectibleTitle=1776 Battle Plaque
+CollectibleDescription=It was here in December, 1776, that 13 soldiers of the Continental Army gave their lives combating a surprise attack by British troops.
+
+[Historical_Graveyard_1 FateCollectibleDataProvider]
+CollectibleTitle=Yellow Fever Memorial Plaque
+CollectibleDescription=Many brave workers from Salem who made the Panama Canal possible, changing world commerce, died in this facility from the dreaded Yellow Fever in 1904.
+
+[Historical_Graveyard_2 FateCollectibleDataProvider]
+CollectibleTitle=William Pynchon Memorial Plaque
+CollectibleDescription=William Pynchon, 1723 - 1789, The foremost chronicler of common daily life in this uncommon town.
+
+[Historical_Graveyard_3 FateCollectibleDataProvider]
+CollectibleTitle=Graveyard History Plaque
+CollectibleDescription=The original graveyard was much smaller than it is today. Because of its proximity to the waterway, it has been used as a quarantine location twice in its history: once for immigrants from England in 1665, who had developed the bubonic plague on their journey across the Atlantic, and once for workers on the Panama Canal, who were sick with Yellow Fever in 1904. In both cases, the victims were housed near the graveyard, and when they died in large numbers, expanded it.
+
+[Historical_Asylum_1 FateCollectibleDataProvider]
+CollectibleTitle=Asylum Dedication Plaque
+CollectibleDescription=This institution is dedicated to the afflicted souls it serves, and for those agents of mercy who comfort them in their torment. 1883.
+
+[Historical_Asylum_2 FateCollectibleDataProvider]
+CollectibleTitle=Spanish Flu Memorial Plaque
+CollectibleDescription=Dedicated to the victims of the great Spanish Influenza epidemic unleashed within this ward in 1918. May their souls find the peace they were denied in life.
+
+[Historical_Asylum_3 FateCollectibleDataProvider]
+CollectibleTitle=Surgical Instruction Theater Dedication Plaque
+CollectibleDescription=Knowledge is nothing if not passed to new generations. May this instructional theater, constructed in 1899, pass the wisdom of learned doctors to future generations.
+
+[Historical_Museum_1 FateCollectibleDataProvider]
+CollectibleTitle=Train Station Memorial Plaque
+CollectibleDescription=Once the mighty iron trains charged forth on rails housed in this building. Now, this place has been transformed into a monument to our town's past, carrying history forward on the rails of our memories.
+
+[Historical_Museum_2 FateCollectibleDataProvider]
+CollectibleTitle=Museum Donor Plaque
+CollectibleDescription=Dedicated to that nameless citizen whose generosity made the care of our town's heritage possible. We delicately restore the past to make a better future.
+
+[Historical_Museum_5 FateCollectibleDataProvider]
+CollectibleTitle=Dunking a Gossip
+CollectibleDescription=Those convicted of gossiping sometimes paid their penance via the dunking stool.
+
+[Historical_Museum_6 FateCollectibleDataProvider]
+CollectibleTitle=Baker in the Stocks
+CollectibleDescription=Being a dishonest baker was one of the many offenses liable to result in the public shaming and torture of the stocks.
+
+[Historical_Town_1 FateCollectibleDataProvider]
+CollectibleTitle=Armaments History Plaque
+CollectibleDescription=On this spot stood a fortification that contained the armaments store sought by British soldiers on February 26, 1775. The brave citizens of this town kept the British army at bay by the strategic use of drawbridges, thereby preventing the seizure of critical weapons for the war that would begin only months later.
+
+[Historical_Town_2 FateCollectibleDataProvider]
+CollectibleTitle=Fountain Dedication Plaque
+CollectibleDescription=This fountain is dedicated to the hope that this quiet town of Salem will be known for peace and reverie.
+
+[Historical_Town_3 FateCollectibleDataProvider]
+CollectibleTitle=Pirate History Plaque
+CollectibleDescription=This spot overlooks the favored launching point of many privateers who operated with tacit permission of the Continental Navy during the Revolutionary War. Salem was the primary harbor for heavily armed and fast-moving ships that would attack Royal Navy ships as they attempted to apply pressure to the neighboring port of Boston Harbor.
+
+[Historical_Town_4 FateCollectibleDataProvider]
+CollectibleTitle=Gas Station History Plaque
+CollectibleDescription=SOC is commonly believed to stand for Salem Oil Company. However, no such company exists. The initials actually stand for Sons Of Charlie, the legal name of this service station, established by three brothers, Chuck (Charles Jr.), Sean, and Seamus O'Leary in 1928, when automobiles started to become common. The business nearly did not survive the Great Depression, but managed to keep itself alive as a front for illegal alcohol sales during prohibition.
+
+[Historical_Town_5 FateCollectibleDataProvider]
+CollectibleTitle=Ashland Hills Cemetery Plaque
+CollectibleDescription=The Ashland Hills Cemetery was founded in 1632, as part of the churchyard for the recent Puritan settlers of the Massachusetts Bay Colony. Certain traumatic events expanded the cemetery significantly, one of which gave the cemetery its name. In 1665, a shipload of immigrants escaping the plague in London, realized that the ship's population was already infected. They remained quarantined in the area of the cemetery, waiting to die. When they did, their bodies were burned, and their ashes buried, and the graveyard was henceforth known as Ashland Hills.
+
+[Historical_House_1 FateCollectibleDataProvider]
+CollectibleTitle=Colonial Kitchen Plaque
+CollectibleDescription=The small kitchen area inside the house was used by servants for tea preparation, but not for major meals. Those were prepared by slaves in a detached kitchen, because of the danger of kitchen fires in colonial times. The danger of fire was very real and common; the house probably had half a dozen different kitchens in its time, and there is none left standing on the grounds today. 
+
+[Historical_House_2 FateCollectibleDataProvider]
+CollectibleTitle=Colonial Parlor Plaque
+CollectibleDescription=The parlor of the judge's house (what we would call the living room) was one of the more spacious indoor areas available for holding trials. The witch trials were sometimes held here, and sometimes in another public building, such as a tavern.
+
+[Historical_House_3 FateCollectibleDataProvider]
+CollectibleTitle=Colonial Cellar Plaque
+CollectibleDescription=The cellar in the home of a judge was often the temporary jail for prisoners awaiting trial. This custom was certainly in practice here, where witch trial suspects were held awaiting the judgment of Judge Hathorne. Long-term holding facilities were unnecessary in these cases, as the penalty for witchcraft under English law was always death.
+
+;------------------------Elizabeth Graffiti------------------------
+[Elizabeth_Apartments_1 FateCollectibleDataProvider]
+CollectibleTitle=Gallows
+CollectibleDescription= Justice and injustice are equally blind.
+
+[Elizabeth_Apartments_2 FateCollectibleDataProvider]
+CollectibleTitle=Coffins
+CollectibleDescription= When death comes, it will never be alone.
+
+[Elizabeth_Church_1 FateCollectibleDataProvider]
+CollectibleTitle=Dunking Chair
+CollectibleDescription= Truth is a hard, cold plunge.
+
+[Elizabeth_Church_2 FateCollectibleDataProvider]
+CollectibleTitle=Staircase
+CollectibleDescription= The path to life, the path to death. The steps hold trembling feet.
+
+[Elizabeth_Church_3 FateCollectibleDataProvider]
+CollectibleTitle=Demons
+CollectibleDescription= The fittest of spirits can fall prey to these dangers.
+
+[Elizabeth_PoliceStation_1 FateCollectibleDataProvider]
+CollectibleTitle=Cannon
+CollectibleDescription= In every century, people find destruction.
+
+[Elizabeth_PoliceStation_2 FateCollectibleDataProvider]
+CollectibleTitle=Judge
+CollectibleDescription= All finery and authority do not make purity.
+
+[Elizabeth_Graveyard_1 FateCollectibleDataProvider]
+CollectibleTitle=Sacrifice
+CollectibleDescription= Sacrifice makes a feast for the innocent.
+
+[Elizabeth_Graveyard_2 FateCollectibleDataProvider]
+CollectibleTitle=Ghost
+CollectibleDescription= There is death, and what comes after death.
+
+[Elizabeth_Asylum_1 FateCollectibleDataProvider]
+CollectibleTitle=Twins
+CollectibleDescription= We each have a twin self, in some way.
+
+[Elizabeth_Asylum_2 FateCollectibleDataProvider]
+CollectibleTitle=Pillory
+CollectibleDescription= To be held in the harsh light is to be held to account.
+
+[Elizabeth_Asylum_3 FateCollectibleDataProvider]
+CollectibleTitle=Baptism
+CollectibleDescription= To drown, or be washed.
+
+[Elizabeth_Asylum_4 FateCollectibleDataProvider]
+CollectibleTitle=The Accused
+CollectibleDescription= Which is the victor? And which is the victim?
+
+[Elizabeth_Museum_1 FateCollectibleDataProvider]
+CollectibleTitle=Mansion
+CollectibleDescription= House of justice, or merely of judgment?
+
+[Elizabeth_Museum_2 FateCollectibleDataProvider]
+CollectibleTitle=Caught
+CollectibleDescription= No one understands what horrors befall the souls they steal.
+
+[Elizabeth_Salem_1 FateCollectibleDataProvider]
+CollectibleTitle=Flowers
+CollectibleDescription= Oh, the things that bloom in this town.
+
+[Elizabeth_Salem_2 FateCollectibleDataProvider]
+CollectibleTitle=Poppet
+CollectibleDescription= Are we the prodder, or are we the poppet?
+
+[Elizabeth_Salem_3 FateCollectibleDataProvider]
+CollectibleTitle=Storm
+CollectibleDescription= Judgment rains down on the unaware.
+
+[Elizabeth_Salem_4 FateCollectibleDataProvider]
+CollectibleTitle=Quest
+CollectibleDescription= The size of a quest can make any man flail.
+
+[Elizabeth_Salem_6 FateCollectibleDataProvider]
+CollectibleTitle=In Her Hands
+CollectibleDescription= Guarded with a tender vengeance.
+
+[Elizabeth_Salem_7 FateCollectibleDataProvider]
+CollectibleTitle=Burning
+CollectibleDescription= Such a harsh refining.
+
+[Elizabeth_Salem_8 FateCollectibleDataProvider]
+CollectibleTitle=Darkness
+CollectibleDescription= Each secret treasure is observed more than darkness knows.
+
+[Elizabeth_Salem_9 FateCollectibleDataProvider]
+CollectibleTitle=Stone
+CollectibleDescription= Some questions cannot be avoided.
+
+;------------------------Rex Narrative------------------------
+;Salem
+[Rex_Salem_1 FateCollectibleDataProvider]
+CollectibleTitle=Rex's Sense of Guilt
+CollectibleDescription=Rex feels guilty for leading Ronan to a life of police work.
+
+[Rex_PoliceStation_2 FateCollectibleDataProvider]
+CollectibleTitle=Rex's Gratitude
+CollectibleDescription=Rex is grateful to Ronan for helping Julia through her mental illness.
+
+;------------------------Baxter Narrative------------------------
+
+;Police Station
+[Baxter_PoliceStation_1 FateCollectibleDataProvider]
+CollectibleTitle=Baxter's Relationship with the Witness's Mother
+CollectibleDescription=Baxter is still working on the Bell Killer case, even though he's been reassigned.
+
+;Located in back alley in Salem
+[Baxter_Salem_2 FateCollectibleDataProvider]
+CollectibleTitle=Baxter and Ronan's Mutual Animosity
+CollectibleDescription=Cops wonder if Baxter hated Ronan enough to kill him.
+
+;------------------------Ronan Narrative------------------------
+;Church
+[Ronan_Church_1 FateCollectibleDataProvider]
+CollectibleTitle=Marrying Julia
+CollectibleDescription=The best day of my life. We had known from the start we would end up here sooner or later.
+
+;Police Station
+[Ronan_Police_1 FateCollectibleDataProvider]
+CollectibleTitle=Seeing My Own Corpse
+CollectibleDescription=Nothing can prepare you for that. For seeing your own corpse. It never felt so much like an empty shell until now. God, I look like a criminal.
+
+[Ronan_Police_2 FateCollectibleDataProvider]
+CollectibleTitle=My First Crimes
+CollectibleDescription=Never forget the rush of taking down my first mark. He didn't see it coming. And I didn't see it coming when my dad held down my arm with a steely grin on his face and a tattoo gun in his hand, ready to give me a memento so the crime would be impossible to forget.
+
+[Ronan_Police_3 FateCollectibleDataProvider]
+CollectibleTitle=When Baxter Tried to Threaten Me
+CollectibleDescription=Baxter thought he could blackmail me with my past -- as if my past hasn't already done all the damage it could do.
+
+;Salem
+[Ronan_Salem_1 FateCollectibleDataProvider]
+CollectibleTitle=The Picture at the Beach
+CollectibleDescription=It's hard to put into the words the happiness Julia brought to my life.
+
+[Ronan_Salem_2 FateCollectibleDataProvider]
+CollectibleTitle=The End of "Forever"
+CollectibleDescription=Thinking about it is so surreal. I instantly have an out of body experience every time. Seeing myself at that moment. After she tried to break up an argument between two men on the street. Two strangers to her. One of which would stab her for no reason at all. She died for trying to help. And the asshole got away. If I'd arrived to meet her just one minute earlier, my life would have been different. Better. And she wouldn't have been gone.
+
+[Ronan_Salem_3 FateCollectibleDataProvider]
+CollectibleTitle=Beatdowns
+CollectibleDescription=It was crazy how often someone picked a fight with me. From early on. Trying to put me in my place at first. Then trying to prove something with their failed attempts to beat me down. Didn't anyone ever tell them? You never poke the sleeping bear.
+
+;------------------------Cassandra Narrative------------------------
+;Apartments
+[Cassandra_Apartments_1 FateCollectibleDataProvider]
+CollectibleTitle=Concern for Joy's Safety
+CollectibleDescription=Joy's safety is the main concern of her mother.
+
+;Police Station
+[Cassandra_PoliceStation_1 FateCollectibleDataProvider]
+CollectibleTitle=Insights on the Killer's Motives
+CollectibleDescription=A pattern of behavior in the killer's motives - that the police are not seeing - is the focus of Joy's mother, but she's having trouble convincing them to take it seriously.
+
+;Graveyard
+[Cassandra_Graveyard_1 FateCollectibleDataProvider]
+CollectibleTitle=Fear of More Killings
+CollectibleDescription=Joy's mother is afraid that the Bell Killer will strike many more times before he's caught.
+
+;Asylum
+[Cassandra_Hospital_1 FateCollectibleDataProvider]
+CollectibleTitle=The Killer's Delusions
+CollectibleDescription=Joy's mother believes the killer suffers from delusions, which are far beyond most people with severe clinically diagnosed psychiatric issues.
+
+;Museum
+[Cassandra_Museum_1 FateCollectibleDataProvider]
+CollectibleTitle=Museum Spirits
+CollectibleDescription= Joy's mother feels spirits from Salem's history are linked to the items kept in the museum.
+
+;House
+[Cassandra_House_1 FateCollectibleDataProvider]
+CollectibleTitle=Sensing Judgment House Disturbances
+CollectibleDescription=Joy's mother senses unusual spirit activity in Judgment House. Unusually strong. Unusually vitriolic. And just plain unusual.
+
+;------------------------Ghost Story------------------------
+;Apartments
+[ApartmentGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=A Watery Grave
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[ApartmentGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 1
+
+[ApartmentGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 2
+
+[ApartmentGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 3
+
+[ApartmentGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 4
+
+[ApartmentGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 5
+
+[ApartmentGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 6
+
+[ApartmentGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Boiler 7
+
+;Church
+[ChurchGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=The Bell Tower Banshee
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[ChurchGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 1
+
+[ChurchGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 2
+
+[ChurchGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 3
+
+[ChurchGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 4
+
+[ChurchGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 5
+
+[ChurchGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 6
+
+[ChurchGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 7
+
+[ChurchGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 8
+
+[ChurchGhostStory_9 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 9
+
+[ChurchGhostStory_10 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 10
+
+[ChurchGhostStory_11 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Hand Saw 11
+
+;Police Station
+[PoliceStationGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=The Stalwart Specter
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[PoliceStationGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 1
+
+[PoliceStationGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 2
+
+[PoliceStationGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 3
+
+[PoliceStationGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 4
+
+[PoliceStationGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 5
+
+[PoliceStationGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 6
+
+[PoliceStationGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 7
+
+[PoliceStationGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Rifle 8
+
+;Graveyard
+[GraveyardGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=The Heirloom
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[GraveyardGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 1
+
+[GraveyardGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 2
+
+[GraveyardGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 3
+
+[GraveyardGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 4
+
+[GraveyardGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 5
+
+[GraveyardGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 6
+
+[GraveyardGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 7
+
+[GraveyardGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 8
+
+[GraveyardGhostStory_9 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 9
+
+[GraveyardGhostStory_10 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 10
+
+[GraveyardGhostStory_11 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 11
+
+[GraveyardGhostStory_12 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 12
+
+[GraveyardGhostStory_13 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Old Heirloom 13
+
+;Asylum
+[AsylumGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=Man in the Box
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[AsylumGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 1
+
+[AsylumGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 2
+
+[AsylumGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 3
+
+[AsylumGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 4
+
+[AsylumGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 5
+
+[AsylumGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 6
+
+[AsylumGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 7
+
+[AsylumGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 8
+
+[AsylumGhostStory_9 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 9
+
+[AsylumGhostStory_10 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Straight Jacket 10
+
+;Museum
+[MuseumGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=Terror on the Tracks
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[MuseumGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 1
+
+[MuseumGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 2
+
+[MuseumGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 3
+
+[MuseumGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 4
+
+[MuseumGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 5
+
+[MuseumGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 6
+
+[MuseumGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 7
+
+[MuseumGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 8
+
+[MuseumGhostStory_9 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 9
+
+[MuseumGhostStory_10 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 10
+
+[MuseumGhostStory_11 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 11
+
+[MuseumGhostStory_12 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 12
+
+[MuseumGhostStory_13 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 13
+
+[MuseumGhostStory_14 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 14
+
+[MuseumGhostStory_15 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Rock 15
+
+;Judgment House
+[JudgementHouseGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=Ashes to Ashes
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[JudgementHouseGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 1
+
+[JudgementHouseGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 2
+
+[JudgementHouseGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 3
+
+[JudgementHouseGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 4
+
+[JudgementHouseGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 5
+
+[JudgementHouseGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 6
+
+[JudgementHouseGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 7
+
+[JudgementHouseGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 8
+
+[JudgementHouseGhostStory_9 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 9
+
+[JudgementHouseGhostStory_10 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 10
+
+[JudgementHouseGhostStory_11 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Spell Book 11
+
+;Town
+[TownGhostStoryContainer FateGhostStoryContainerDataProvider]
+StoryTitle=Eternal Flame
+StoryDescription=Collected a series of mysterious vestige artifacts.
+
+[TownGhostStory_1 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 1
+
+[TownGhostStory_2 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 2
+
+[TownGhostStory_3 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 3
+
+[TownGhostStory_4 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 4
+
+[TownGhostStory_5 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 5
+
+[TownGhostStory_6 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 6
+
+[TownGhostStory_7 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 7
+
+[TownGhostStory_8 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 8
+
+[TownGhostStory_9 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 9
+
+[TownGhostStory_10 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 10
+
+[TownGhostStory_11 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 11
+
+[TownGhostStory_12 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 12
+
+[TownGhostStory_13 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 13
+
+[TownGhostStory_14 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 14
+
+[TownGhostStory_15 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 15
+
+[TownGhostStory_16 FateGhostStoryCollectibleDataProvider]
+CollectibleTitle=Gas Can 16
+
+;================================================================================
+;	Badge Data
+;================================================================================
+[BadgeTitleMessage]
+Award_DiscoveryBadge=1 Badge
+Award_PrecisionBadge1=1 Badge
+Award_PrecisionBadge2=2 Badges
+Award_PrecisionBadge3=3 Badges
+Award_PrecisionBadge4=4 Badges
+Award_PrecisionBadge5=5 Badges
+
+[BadgeDescMessage]
+Award_DiscoveryBadge=You earned a badge.
+Award_PrecisionBadge1=You earned a badge.
+Award_PrecisionBadge2=You earned 2 badges.
+Award_PrecisionBadge3=You earned 3 badges.
+Award_PrecisionBadge4=You earned 4 badges.
+Award_PrecisionBadge5=You earned 5 badges.
+
+;==========================================================
+; Episode data providers
+;==========================================================
+
+[JournalSalem FateEpisodeDataProvider]
+EpisodeTitle=Salem
+
+[JournalApartments FateEpisodeDataProvider]
+EpisodeTitle=Apartments
+
+[JournalHospital FateEpisodeDataProvider]
+EpisodeTitle=Lux Aeterna Psychiatric Hospital
+
+[JournalChurch FateEpisodeDataProvider]
+EpisodeTitle=Church
+
+[JournalCemetery FateEpisodeDataProvider]
+EpisodeTitle=Ashland Hills Cemetery
+
+[JournalMuseum FateEpisodeDataProvider]
+EpisodeTitle=Salem History Museum
+
+[JournalPolice FateEpisodeDataProvider]
+EpisodeTitle=Salem Police Department
+
+[JournalJudgement FateEpisodeDataProvider]
+EpisodeTitle=Judgment House
+
+[Episode_01 FateEpisodeDataProvider]
+EpisodeTitle=Episode_01
+
+[episode_01d FateEpisodeDataProvider]
+EpisodeTitle=episode_01d
+
+[episode_02 FateEpisodeDataProvider]
+EpisodeTitle=episode_02
+
+[episode_03 FateEpisodeDataProvider]
+EpisodeTitle=episode_03
+
+[episode_04 FateEpisodeDataProvider]
+EpisodeTitle=episode_04
+
+[episode_04d FateEpisodeDataProvider]
+EpisodeTitle=episode_04d
+
+[episode_05 FateEpisodeDataProvider]
+EpisodeTitle=episode_05
+
+[episode_06 FateEpisodeDataProvider]
+EpisodeTitle=episode_06
+
+[episode_07 FateEpisodeDataProvider]
+EpisodeTitle=episode_07
+
+[episode_08 FateEpisodeDataProvider]
+EpisodeTitle=episode_08
+
+[episode_09 FateEpisodeDataProvider]
+EpisodeTitle=episode_09
+
+[episode_10d FateEpisodeDataProvider]
+EpisodeTitle=episode_10d
+
+[episode_10 FateEpisodeDataProvider]
+EpisodeTitle=episode_10
+
+[episode_11 FateEpisodeDataProvider]
+EpisodeTitle=episode_11
+
+[episode_12 FateEpisodeDataProvider]
+EpisodeTitle=episode_12
+
+[episode_12d FateEpisodeDataProvider]
+EpisodeTitle=episode_12d
+
+[sq_HauntedJerk FateEpisodeDataProvider]
+EpisodeTitle=Haunted Jerk
+
+[sq_IrisRose FateEpisodeDataProvider]
+EpisodeTitle=The Twins
+
+[sq_MuseumMystery FateEpisodeDataProvider]
+EpisodeTitle=Museum Mystery
+
+[sq_Receptionist FateEpisodeDataProvider]
+EpisodeTitle=Separated at Birth
+
+[sq_Robinson FateEpisodeDataProvider]
+EpisodeTitle=No Physical Evidence
+
+[sq_Stewart FateEpisodeDataProvider]
+EpisodeTitle=Breaking the Ring
+
+[sq_Spontaneous FateEpisodeDataProvider]
+EpisodeTitle=Souls in Need
+
+[episode_05 FateEpisodeDataProvider]
+EpisodeTitle=episode_05
+
+[episode_11 FateEpisodeDataProvider]
+EpisodeTitle=episode_11
+
+[episode_12 FateEpisodeDataProvider]
+EpisodeTitle=episode_12

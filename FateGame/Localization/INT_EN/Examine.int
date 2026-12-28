@@ -1,0 +1,219 @@
+;===============================================================================
+; Examine.int
+;	All localized strings related to Examine Minigame
+;===============================================================================
+[Words]
+
+TestCorrect01=Correct01
+TestWrong01=Wrong01
+TestCorrect02=Correct02
+TestWrong02=Wrong02
+TestCorrect03=Correct03
+TestWrong03=Wrong03
+
+;===============================================================================
+; Episode 2 Examine Words
+;===============================================================================
+ep02_ronan_c01=Shot
+ep02_ronan_c02=Fell
+ep02_ronan_w01=Stabbed
+ep02_ronan_w02=Uninjured
+ep02_ronan_w03=Buried
+
+ep02_killer_c01=Purposeful
+ep02_killer_c02=Searching
+ep02_killer_w01=Random
+ep02_killer_w02=Fighting
+ep02_killer_w03=Leaving
+
+ep02_joy_c01=Frightened
+ep02_joy_c02=Watching
+ep02_joy_c03=Hiding
+ep02_joy_w01=Calm
+ep02_joy_w02=Confident
+ep02_joy_w03=Ignoring
+ep02_joy_w04=Interfering
+ep02_joy_w05=Fighting
+
+;===============================================================================
+; Episode 4 Examine Words
+;===============================================================================
+ep04_wall_crack_c01=Concealed
+ep04_wall_crack_c02=Side
+ep04_wall_crack_c03=Open
+ep04_wall_crack_w01=Front
+ep04_wall_crack_w02=Sparkling
+ep04_wall_crack_w03=Visible
+
+ep04_gala_invite_c01=Museum
+ep04_gala_invite_c02=Exhibit
+ep04_gala_invite_c03=History
+ep04_gala_invite_w01=Library
+ep04_gala_invite_w02=Showroom
+ep04_gala_invite_w03=Auction
+ep04_gala_invite_w04=Art
+ep04_gala_invite_w05=Science
+
+ep04_gunrack_c01=Stain
+ep04_gunrack_c02=Imprinted
+ep04_gunrack_c03=Matches Gun Rack
+ep04_gunrack_w01=Writing
+ep04_gunrack_w02=Shadow
+ep04_gunrack_w03=Drawn
+ep04_gunrack_w04=Projected
+ep04_gunrack_w05=Matches Body Outline
+
+;===============================================================================
+; Episode 5 Examine Words
+;===============================================================================
+ep05_Body_c01=Washed Up
+ep05_Body_w01=Dry
+ep05_Body_w06=Sunken
+ep05_Body_c02=Deceased
+ep05_Body_w02=Living
+ep05_Body_w03=Sleeping
+ep05_Body_c03=Tattered
+ep05_Body_w04=Clean
+ep05_Body_w05=Spotless
+
+
+;===============================================================================
+; Episode 6 Examine Words
+;===============================================================================
+
+;Twins Drawing
+ep06_Drawing_c01=Two Girls
+ep06_Drawing_c02=Linked
+ep06_Drawing_w01=Brothers
+ep06_Drawing_w02=Enemies
+ep06_Drawing_w03=Fighting
+ep06_Drawing_w04=Isolated
+ep06_Drawing_w05=Sunflowers
+
+;Bell Drawing
+ep06_Drawing_02_c01=Bell
+ep06_Drawing_02_c02=Burned at the Stake
+ep06_Drawing_02_w01=Hat
+ep06_Drawing_02_w02=Wind Chime
+ep06_Drawing_02_w03=Hung
+ep06_Drawing_02_w04=Decapitated
+
+;Bound Girl Drawing
+ep06_Drawing_03_c01=Chased
+ep06_Drawing_03_c02=Tormented
+ep06_Drawing_03_w01=Retreating
+ep06_Drawing_03_w02=Safe
+ep06_Drawing_03_w03=Happy
+ep06_Drawing_03_w04=Playful
+
+
+;===============================================================================
+; Episode 7 Examine Words
+;===============================================================================
+ep07_Gallows_c01=Old
+ep07_Gallows_c02=Handmade
+ep07_Gallows_c03=Rickety
+ep07_Gallows_w01=New
+ep07_Gallows_w02=Machined
+ep07_Gallows_w03=Sturdy
+ep07_Gallows_w04=Disassembled
+
+ep07_Stake_c01=Torture
+ep07_Stake_c02=Burned to Death
+ep07_Stake_c03=Rose
+ep07_Stake_w01=Painless
+ep07_Stake_w02=Numbness
+ep07_Stake_w03=Exposed to the Elements
+ep07_Stake_w04=Sophia
+
+ep07_Dunking_chair_c01=Water
+ep07_Dunking_chair_c02=Drown
+ep07_Dunking_chair_c03=Sophia
+ep07_Dunking_chair_w01=Fire
+ep07_Dunking_chair_w02=Ice
+ep07_Dunking_chair_w03=Strangle
+ep07_Dunking_chair_w04=Rose
+ep07_Dunking_chair_w05=Iris
+
+ep07_Suspicious_Baxter_c01=Sneaky
+ep07_Suspicious_Baxter_c02=Holding
+ep07_Suspicious_Baxter_c03=Flat Object
+ep07_Suspicious_Baxter_w01=Honest
+ep07_Suspicious_Baxter_w02=Rude
+ep07_Suspicious_Baxter_w03=Destroying
+ep07_Suspicious_Baxter_w04=Statue
+ep07_Suspicious_Baxter_w05=Papers
+
+;===============================================================================
+; Episode 8 Examine Words
+;===============================================================================
+
+;Courtyard Symbol
+ep08_courtyard_c01=Improvised Weapon
+ep08_courtyard_c02=Statue Stones
+ep08_courtyard_c03=Crushed to Death
+ep08_courtyard_w01=Suicide
+ep08_courtyard_w06=Strangled
+ep08_courtyard_w02=Accidental Death
+ep08_courtyard_w03=Broken Window
+ep08_courtyard_w04=Boulders
+ep08_courtyard_w05=Shot
+
+ep08_murderstone_c01=Weapon
+ep08_murderstone_c02=Slow
+ep08_murderstone_c03=Piled
+ep08_murderstone_w01=Tool
+ep08_murderstone_w02=Chalk
+ep08_murderstone_w03=Steel
+ep08_murderstone_w04=Fast
+ep08_murderstone_w05=Lift
+ep08_murderstone_w06=Drop
+
+ep08_bloodtrail_c01=Dragging
+ep08_bloodtrail_c02=Fractured
+ep08_bloodtrail_c03=Bleeding
+ep08_bloodtrail_w01=Walking
+ep08_bloodtrail_w02=Crawled
+ep08_bloodtrail_w03=Lift
+ep08_bloodtrail_w04=Drop
+ep08_bloodtrail_w05=Tool
+
+ep08_irisresidue_c01=Falling
+ep08_irisresidue_c02=Needs Help
+ep08_irisresidue_c03=Scared
+ep08_irisresidue_w01=Clutching
+ep08_irisresidue_w02=Arranging
+ep08_irisresidue_w03=Seated
+ep08_irisresidue_w04=Calm
+
+ep08_killerresidue_c01=Discovered
+ep08_killerresidue_c02=Staring
+ep08_killerresidue_c03=Angry
+ep08_killerresidue_w01=Hiding
+ep08_killerresidue_w02=Blinded
+ep08_killerresidue_w03=Ignoring
+ep08_killerresidue_w04=Intimidated
+ep08_killerresidue_w05=Scared
+
+ep08_catresidue_c01=Hissing
+ep08_catresidue_w01=Walking
+ep08_catresidue_w02=Sleeping
+
+
+;===============================================================================
+; Episode 9 Examine Words
+;===============================================================================
+ep09_AbigailImprisoned_c01=Imprisoned
+ep09_AbigailImprisoned_w01=Playing
+ep09_AbigailImprisoned_w02=Resting
+ep09_AbigailImprisoned_c02=Pleading
+ep09_AbigailImprisoned_w03=Singing
+
+
+ep09_JudgeResidue_c01=Accusing
+ep09_JudgeResidue_w01=Talking
+ep09_JudgeResidue_c02=Stern
+ep09_JudgeResidue_w02=Pleased
+ep09_JudgeResidue_w03=Calm
+ep09_JudgeResidue_c03=Judging
+ep09_JudgeResidue_w04=Helping

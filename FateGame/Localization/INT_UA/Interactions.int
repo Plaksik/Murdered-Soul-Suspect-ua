@@ -1,0 +1,823 @@
+
+;===============================================================================
+; Object Actions are the actions available through interaction or possession.
+;===============================================================================
+[Interaction_ObjectAction]
+HUDAction_Depossess=	Dispossess
+HUDAction_Influence=	Influence
+HUDAction_Eavesdrop=	Eavesdrop
+HUDAction_Peek=			Peek
+HUDAction_MindRead=		Mind Read
+HUDAction_Meow=			Meow
+HUDAction_Investigation=<Strings:FateGame.FateHUD.HUDButtonY> Conclude Investigation
+HUDAction_Possess=		<Strings:FateGame.FateHUD.HUDButtonF> Possess
+HUDAction_Execute=		Hold <Strings:FateGame.FateHUD.HUDButtonF> Execute
+HUDAction_Struggle=		Mash <Strings:FateGame.FateHUD.HUDButtonA> Escape
+HUDAction_Activate=		<Strings:FateGame.FateHUD.HUDButtonX> Activate
+HUDAction_Deactivate=	<Strings:FateGame.FateHUD.HUDButtonX> Deactivate
+HUDAction_Reveal=		<Strings:FateGame.FateHUD.HUDButtonF> Reveal
+HUDAction_Remove=		<Strings:FateGame.FateHUD.HUDButtonF> Remove
+HUDAction_Malfunction=	<Strings:FateGame.FateHUD.HUDButtonF> Poltergeist
+HUDAction_Deduct=		<Strings:FateGame.FateHUD.HUDButtonY> Find an Answer
+HUDAction_Search=		<Strings:FateGame.FateHUD.HUDButtonX> Inspect
+HUDAction_Observe=		<Strings:FateGame.FateHUD.HUDButtonX> Observe
+HUDAction_Examine=		<Strings:FateGame.FateHUD.HUDButtonX> Analyze Details
+HUDAction_Touch=		<Strings:FateGame.FateHUD.HUDButtonX> Focus
+HUDAction_TouchRonan=	<Strings:FateGame.FateHUD.HUDButtonX> Touch
+HUDAction_Camera=		<Strings:FateGame.FateHUD.HUDButtonL> Move Camera
+HUDAction_SoulSuck=		Mash <Strings:FateGame.FateHUD.HUDButtonX> Resist
+HUDAction_PauseMenuA=	<Strings:FateGame.FateHUD.HUDButtonA> Continue
+HUDAction_PauseMenuB=	<Strings:FateGame.FateHUD.HUDButtonB> Continue
+HUDAction_PauseMenuX=	<Strings:FateGame.FateHUD.HUDButtonX> Continue
+HUDAction_PauseMenuY=	<Strings:FateGame.FateHUD.HUDButtonY> Continue
+HUDAction_TouchAction=	<Strings:FateGame.FateHUD.HUDButtonA> Inspect
+HUDAction_Action=	<Strings:FateGame.FateHUD.HUDBUttonA> Peek
+HUDAction_Cancel=		<Strings:FateGame.FateHUD.HUDButtonB> Cancel
+HUDAction_LeftStickLookAround=<Strings:FateGame.FateHUD.HUDButtonK> Move Hand
+HUDAction_LeftStickMoveCursor=<Strings:FateGame.FateHUD.HUDButtonK> Move Cursor
+HUDAction_Talk=			<Strings:FateGame.FateHUD.HUDButtonX> Talk
+HUDAction_Help=			<Strings:FateGame.FateHUD.HUDButtonX> Help
+HUDAction_GrabSophia=	<Strings:FateGame.FateHUD.HUDButtonX> Grab Sophia's Arm
+HUDAction_SelfInfluence=<Strings:FateGame.FateHUD.HUDButtonY> Reexamine
+HUDAction_Enter=		<Strings:FateGame.FateHUD.HUDButtonX> Enter
+HUDAction_Exit=			<Strings:FateGame.FateHUD.HUDButtonX> Exit
+HUDAction_Interrogate=	<Strings:FateGame.FateHUD.HUDButtonX> Question
+HUDAction_GrabAbigail=	<Strings:FateGame.FateHUD.HUDButtonX> Grab Abigail's Arm
+HUDAction_HandsEscape=	<Strings:FateGame.FateHUD.HUDButtonBigD>
+HUDAction_SoulSuckEscape=<Strings:FateGame.FateHUD.HUDButtonD> Resist
+HUDAction_Hide=			<Strings:FateGame.FateHUD.HUDButtonF> Hide
+HUDAction_UnHide= 		Exit
+HUDAction_Distract=		<Strings:FateGame.FateHUD.HUDButtonF> Distract
+HUDAction_Stun=			<Strings:FateGame.FateHUD.HUDButtonF> Stun
+HUDAction_Collect=		<Strings:FateGame.FateHUD.HUDButtonX> Collect
+HUDAction_RonanCollect=	<Strings:FateGame.FateHUD.HUDButtonX> Review My Life
+HUDAction_Converse=		<Strings:FateGame.FateHUD.HUDButtonX> Talk
+HUDAction_Ep01Question=	<Strings:FateGame.FateHUD.HUDButtonX> Ask About the World
+HUDAction_Ep03Question=	<Strings:FateGame.FateHUD.HUDButtonX> Ask About the Bell Killer
+HUDAction_Ep10Question=	<Strings:FateGame.FateHUD.HUDButtonX> Question
+HUDAction_ListenIn=		<Strings:FateGame.FateHUD.HUDButtonX> Eavesdrop
+HUDAction_Complete=		<Strings:FateGame.FateHUD.HUDButtonY> Complete
+HUDAction_Read=		    <Strings:FateGame.FateHUD.HUDButtonX> Examine Details
+HUDAction_Open=			<Strings:FateGame.FateHUD.HUDButtonX> Open
+
+;Prototype QTE actions
+HUDAction_QTE_MashX=	MASH <Strings:FateGame.FateHUD.HudButtonX> TO NOT DIE!
+HUDAction_QTE_PressA=	PRESS <Strings:FateGame.FateHUD.HudButtonA> TO NOT DIE!
+
+;Enemy Execute QTE Prompts
+HUDAction_ExecutePrompt_StartButton=
+HUDAction_ExecutePrompt_StartStick=
+HUDAction_ExecutePrompt_Middle=+
+HUDAction_ExecutePrompt_End=Finish
+HUDAction_HandsPrompt_End=Escape
+
+HUDAction_GB_LeftStick_Left=<Strings:FateGame.FateHUD.HUDButtonBigM>
+HUDAction_GB_LeftStick_Right=<Strings:FateGame.FateHUD.HUDButtonBigN>
+HUDAction_GB_LeftStick_Up=<Strings:FateGame.FateHUD.HUDButtonBigI>
+HUDAction_GB_LeftStick_Down=<Strings:FateGame.FateHUD.HUDButtonBigJ>
+HUDAction_GB_X=<Strings:FateGame.FateHUD.HUDButtonBigX>
+HUDAction_GB_Y=<Strings:FateGame.FateHUD.HUDButtonBigY>
+HUDAction_GB_A=<Strings:FateGame.FateHUD.HUDButtonBigA>
+HUDAction_GB_B=<Strings:FateGame.FateHUD.HUDButtonBigB>
+HUDAction_GB_LB=<Strings:FateGame.FateHUD.HUDButtonBigC>
+
+; Episode 10 Gun
+HUDAction_GrabGun=	<Strings:FateGame.FateHUD.HUDButtonX> Grab Gun
+
+; VS2
+HUDAction_AptExit =Hold <Strings:FateGame.FateHUD.HUDButtonX> to Exit Apartment
+
+; Prototyping
+Proto_Activate =<Font Face='$ControllerFont' Color='#ffffff'>X</Font> Activate
+Proto_Deactivate =<Font Face='$ControllerFont' Color='#ffffff'>X</Font> Deactivate
+Proto_Reveal =<Font Face='$ControllerFont' Color='#ffffff'>X</Font> Reveal
+Proto_Remove =<Font Face='$ControllerFont' Color='#ffffff'>X</Font> Remove
+
+;===============================================================================
+; Interaction Object Names
+;===============================================================================
+
+[Interaction_ObjectName]
+npc_security_guard =Security Guard
+self_influence_volume=Self Influence
+
+; Combat Prototype 02/13 JO
+obj_hide = Hide Object
+obj_distract = Distract Object
+obj_stun = Stun Object
+obj_sarcophagus = Sarcophagus
+obj_gate = Gate
+
+;===============================================================================
+; Combat Objects
+;===============================================================================
+
+obj_distract_raven = Memory Of Cawing Raven
+
+;===============================================================================
+; General Interaction Objects
+;===============================================================================
+
+obj_artifact=Artifact
+obj_backpack=Backpack
+obj_binoculars=Binoculars
+obj_boat=Toy Boat
+obj_book=Book
+obj_briefcase=Briefcase
+obj_broken_glass=Glass Shards
+obj_broken_statue=Statue Base
+obj_bulletin_board=Bulletin Board
+obj_busted_table=Busted Table
+obj_cache=Cache
+obj_camera=Camera
+obj_car=Car
+obj_card=Card
+obj_cell_phone=Cell Phone
+obj_checkbook=Check Book
+obj_cinder_blocks=Cinder Blocks
+obj_classifieds=Classified Section
+obj_clues=Clues
+obj_coffee_maker=Coffee Maker
+obj_computer=Computer
+obj_copier=Copier
+obj_corpse=Corpse
+obj_desk=Desk
+obj_door_button=Door Button
+obj_drinking_fountain=Drinking Fountain
+obj_dryer=Dryer
+obj_dusk_debris=Debris
+obj_elevator_panel=Elevator Panel
+obj_espresso_machine=Espresso Machine
+obj_file=File
+obj_filing_cabinet=Filing Cabinet
+obj_keys=Keys
+obj_lamp_post=Lamp Post
+obj_light=Light
+obj_living_graffiti=Graffiti
+obj_loud_machine=Loud Machine
+obj_map=Map
+obj_microphone=Microphone
+obj_microwave=Microwave
+obj_open_window=Open Window
+obj_orderly=Orderly
+obj_phone=Phone
+obj_photo=Photo
+obj_police_car=Police Car
+obj_police_officer=Police Officer
+obj_police_radio=Police Radio
+obj_purse=Purse
+obj_printer=Printer
+obj_radio=Radio
+obj_remote=Remote
+obj_residue=Residue
+obj_safe=Safe
+obj_security_camera=Security Camera
+obj_security_panel=Security Panel
+obj_soda_machine=Soda Machine
+obj_stapler=Stapler
+obj_stove=Stove
+obj_symbol=Symbol
+obj_table_fan=Table Fan
+obj_television=Television
+obj_tracks=Tracks
+obj_trash_can=Trash Can
+obj_tree=Tree
+obj_vacuum=Vacuum
+obj_washer=Washer
+obj_watch=Watch
+obj_water_fountain=Water Fountain
+obj_witness=Witness
+obj_Armory=Armory Wall
+obj_Cannon=Cannon
+obj_Platform=Wooden Platform
+obj_Balcony=Wooden Balcony
+obj_Crate=Wooden Crate
+UnrevealedNameString=Unknown
+
+;===============================================================================
+; General Characters
+;===============================================================================
+
+obj_baxter=Officer Baxter
+obj_joy =Joy
+obj_ghostgirl =Ghost Girl
+obj_abigail =Abigail
+obj_robinson=Officer Robinson
+obj_stewart=Officer Stewart
+obj_rex=Rex
+obj_Sophia=Sophia
+obj_julia=Julia
+obj_mindless_ghost=Mindless Ghost
+
+; Side quest NPCs
+obj_Linda=Linda Emrani
+obj_assistant=Randel
+obj_docent=Museum Docent
+obj_worker=Worker
+obj_shadyguy=Shady Business Man
+obj_junkie=Junkie
+obj_drug_dealer=Drug Dealer
+obj_Alex=Alex Legrand
+obj_Irving=Grady
+obj_Vinnie=Vinnie
+obj_Alistair=Alistair
+obj_Courtney=Courtney
+obj_Stan=Stan
+obj_Walter=Walter
+obj_Bruce=Bruce
+obj_Gus=Gus
+obj_Audrey=Audrey
+obj_Frank=Frank
+obj_Gigi=GiGi
+obj_Vera=Vera Keenan
+obj_Marshall=Marshall Timm
+obj_jerk=Jeremy Samson
+obj_jerks_father=Old Man Samson
+obj_bonkers=Bonkers
+obj_louie=Louie
+obj_steven=Steven
+obj_jonny=Jonny
+obj_dealer=Dealer
+obj_julio=Julio Alves
+
+; Ghost NPCs
+obj_ghost=Ghost
+obj_ghost_determined=Determined Ghost
+obj_ghost_distraught=Distraught Ghost
+obj_ghost_confused=Confused Ghost
+obj_ghost_frustrated=Frustrated Ghost
+
+; Enemies
+obj_enemy_01=Demon
+
+;===============================================================================
+; General Ghost World
+;===============================================================================
+
+obj_memory_residue =Memory Residue
+obj_vestige =Vestige
+obj_graffiti =Hidden Code
+
+;===============================================================================
+; Collectibles
+;===============================================================================
+
+obj_julia_note=Vestige Note
+obj_history_marker=Historical Society Placard
+obj_living_collectible=Collectibe
+
+;Streets
+obj_memento_streets_baxter=Gang Tattoo Guide
+obj_memento_streets_cops=Pepper Spray
+obj_memento_streets_ronan=Baseball Ticket
+obj_memento_streets_bellkiller_1=Rope
+obj_memento_streets_bellkiller_2=Article from the 50s
+obj_memento_streets_bellkiller_3=Conspiracy Theorist Article
+obj_memento_streets_bellkiller_4=Article on Beach Fire
+obj_memento_streets_bellkiller_5=Fire Pit
+obj_memento_streets_bellkiller_6=Neighborhood Watch Alert
+obj_memento_streets_bellkiller_7=Kitchen Knife
+obj_memento_streets_bellkiller_8=Fortune Teller Flier
+obj_memento_streets_bellkiller_9=Graffiti
+obj_memento_streets_joy=Ammo Box
+
+;Apartment
+obj_memento_apt_cassandra_1=Flight Bag
+obj_memento_apt_cassandra_2=Spirits of all Worlds
+obj_memento_apt_cassandra_3=Passport
+obj_memento_apt_cassandra_4=Tarot Cards
+obj_memento_apt_cassandra_5=SPD Letter
+obj_memento_apt_cassandra_6=Cell Phone
+obj_memento_apt_joy_1=Blueprints
+obj_memento_apt_joy_2=Military MRE
+obj_memento_apt_joy_3=Undiscovered Salem
+obj_memento_apt_joy_4=Survivalism Guide
+obj_memento_apt_rex_1=Business Card
+obj_memento_apt_stewart_1=To-Do List
+obj_memento_apt_stewart_2=Dojo Flyer
+obj_memento_apt_bellkilller_1=Neighborhood Watch Flier
+obj_memento_apt_bellkilller_2=Serial Killer Article
+obj_memento_apt_bellkilller_3=Crime Alert
+obj_memento_apt_bellkilller_4=Famous Serial Killers
+
+;Church
+obj_memento_church_mccauley_1=Spare Blankets
+obj_memento_church_mccauley_2=Rule of St. Benedict
+obj_memento_church_mccauley_3=Story of Boy's Town
+obj_memento_church_mccauley_4=Seed Packet
+obj_memento_church_mccauley_5=Icon of St. Barbara
+obj_memento_church_mccauley_6=Relic of St. Ignatius
+obj_memento_church_joy_1=Sleeping Bag
+obj_memento_church_joy_2=Backpack
+obj_memento_church_joy_3=Vacuum Flask
+obj_memento_church_abigail_1=Old Bible
+obj_memento_church_abigail_2=Maladies and Afflictions
+obj_memento_church_ronan_1=Marriage License
+
+;Police Station
+obj_memento_police_baxter_1=Dowsing Rod
+obj_memento_police_baxter_2=Rocky Marciano Biography
+obj_memento_police_baxter_3=Letter
+obj_memento_police_sophia_1=Missing Person Poster
+obj_memento_police_ronan_1=Ronan's Hat
+obj_memento_police_ronan_2=Ronan's File
+obj_memento_police_ronan_3=Picture of Julia
+obj_memento_police_rex_1=Lieutenant's Notice
+obj_memento_police_rex_2=Family Mental Illness
+obj_memento_police_rex_3=Photo of Rex and Ronan
+obj_memento_police_rex_4=Childhood Photo
+obj_memento_police_julia_1=Doll
+obj_memento_police_bellkiller_1=Serial Killer Victim
+obj_memento_police_bellkiller_2=Killer's Mark
+obj_memento_police_bellkiller_3=Forensics
+obj_memento_police_bellkiller_4=Burnt Rope
+obj_memento_police_stewart_1=Notes on Serial Killer
+obj_memento_police_stewart_2=Training Plan
+
+;===============================================================================
+; Level Titles
+;===============================================================================
+
+obj_apartment=Apartments
+obj_alley=Alley
+obj_mental=Lux Aeterna Psychiatric Hospital
+obj_church=Church
+obj_graveyard=Ashland Hills Cemetery
+obj_museum=Salem History Museum
+obj_police_station=Salem Police Department
+obj_streets=Town
+obj_mansion=Judgment House
+
+===============================================================================
+; Episode 1 Object Names
+;===============================================================================
+
+; Street
+obj_ep01_alley_door=Alley Door
+obj_ep01_hoist =Hoist
+obj_ep01_hank =Hank
+
+;===============================================================================
+; Episode 2 Object Names
+;===============================================================================
+
+; Street
+obj_ep02_bystander=Bystander
+obj_ep02_ronan_corpse =My body
+obj_ep02_photo_officer=Forensics Photographer
+obj_ep02_shell_casings=Shell Casings
+obj_ep02_broken_glass=Glass Shards
+obj_ep02_gun=My Gun
+obj_ep02_street=Your Murder Scene
+obj_ep02_street_witness=Distraught Bystander
+obj_ep02_talkingghost1=Joe
+obj_ep02_talkingghost2=Millicent
+
+; Apartment Interior
+obj_ep02_oldman=Walter
+obj_ep02_oldwoman=Grace
+obj_ep02_jennifer=Jennifer
+obj_ep02_alvin=Alvin
+obj_ep02_everine=Everine
+obj_ep02_nathan=Nathan
+obj_ep02_brigitte=Brigitte
+obj_ep02_window_lady =Young lady at window
+obj_ep02_tv_watcher =Man watching television
+obj_ep02_party_guy =Party guy
+obj_ep02_ghost_woman=Ashley
+
+; Joy Apartment
+obj_ep02_baseball_bat =Baseball Bat
+obj_ep02_preist_picture =Bulletin Board
+obj_ep02_killer=Memory Residue
+obj_ep02_joy_hiding=Memory Residue
+obj_ep02_dent=Dent
+obj_ep02_window=Window
+obj_ep02_WindowExit=Window to Fire Escape
+obj_ep02_apartment=Apartment 4A
+obj_ep02_priest_photo=Missing Photo
+obj_ep02_ghost_clock=Grandfather Clock
+obj_ep02_spirit_book=Book
+obj_ep02_tarot_cards=Cards
+obj_ep02_files=Papers
+
+;===============================================================================
+; Episode 3 Objects
+;===============================================================================
+
+obj_ep03_officerglover =Officer Glover
+obj_ep03_officersimon =Officer Simon
+obj_ep03_bridge =Ghostly Destroyed Bridge
+obj_ep03_landslide =Ghostly Landslide
+obj_ep03_stairs =Ghostly Platform
+obj_ep03_rectoryruin1 =Ghostly Charred Ruins
+obj_ep03_mccauley =Priest
+obj_ep03_vacuum =Unplugged Vacuum
+obj_ep03_joyresidue1 =Memory residue
+obj_ep03_joyresidue2 =Memory residue
+obj_ep03_joy =The Witness
+obj_ep03_organ =Pipe Organ
+obj_ep03_ChurchSign =Sign
+
+;===============================================================================
+; Episode 4 Object Names
+;===============================================================================
+
+obj_ep04_gunrack=Gun Rack
+obj_ep04_papertrail=Paper Trail
+obj_ep04_cabinet=Filing Cabinet
+obj_ep04_blackmail_photo=Mug Shot
+obj_ep04_desk=Baxter's Desk
+obj_ep04_coffee=Coffee Spill
+obj_ep04_trash=Trash Can
+obj_ep04_residue=Memeory Residue of Baxter
+obj_ep04_gala=Gala Invitation
+obj_ep04_office=Baxter's Office
+obj_ep04_shelia=Sheila Winston
+obj_ep04_enid=Enid Samuelson
+obj_ep04_wall_crack=Wall Crack
+
+;===============================================================================
+; Episode 5 Objects
+;===============================================================================
+
+obj_ep05_rex_residue =Memory residue
+obj_ep05_baxter_hat =Weathered Hat
+obj_ep05_body =Memory residue
+obj_ep05_tree =Mysterious Tree
+obj_ep05_riverscene =River Crime Scene
+obj_ep05_tape =Tattered Police Tape
+obj_ep05_ground =Muddy Ground
+obj_ep05_rope =Water-Logged Rope
+obj_ep05_fence =Weakened Fence
+obj_ep05_sarcophagus =Sarcophagus
+
+;===============================================================================
+; Episode 6 Objects
+;===============================================================================
+
+obj_ep06_Photo_Of_Boy =Photo
+obj_ep06_Motivational_Poster =Poster
+obj_ep06_Self_Help_Book =Self Help Book
+obj_ep06_Mental_Book =Mental Book
+obj_ep06_Schedule =Schedule
+ep06_Get_Well_Doll =T-Rex Doll
+obj_ep06_Iris_Room =Asylum Mystery
+obj_ep06_Iris =Iris
+obj_ep06_Receptionist =Receptionist
+obj_ep06_Sheets =Sheets
+obj_ep06_Crayons =Crayons
+obj_ep06_Bell_Drawing =Drawing
+obj_ep06_Thorned_Rose_Drawing =Drawing
+obj_ep06_Twins_Drawing =Drawing
+obj_ep06_Burned_At_The_Stake =Burned To Death
+
+;===============================================================================
+; Episode 7 Objects
+;===============================================================================
+
+obj_ep07_Gallows =Gallows
+obj_ep07_Stake =Stake
+obj_ep07_Judgment =Judgment House Display
+obj_ep07_Pillory =Pillory
+obj_ep07_Dunking_chair =Dunking Chair
+obj_ep07_Crushing_Stones =Crushing Stones
+obj_ep07_Divination_Crystal =Divination Crystal
+obj_ep07_Newspaper_article =Newspaper article
+obj_ep07_deduction =Find an Answer
+obj_ep07_Myla =Myla
+obj_ep07_Janie =Janie
+obj_ep07_Craig =Craig
+obj_ep07_Abner =Abner
+
+;===============================================================================
+; Episode 8 Object Names
+;===============================================================================
+
+obj_ep08_broken_glass =Broken Glass
+obj_ep08_statue_stones =Statue Stones
+obj_ep08_cracks =Cracks
+obj_ep08_blood_trail =Blood
+obj_ep08_bloody_symbol =Symbol
+obj_ep08_iris_flees_residue =Memory Residue
+obj_ep08_detective_eavesdrop =Detective Davis
+obj_ep08_open_window =Window
+obj_ep08_watch =Officer Howell
+obj_ep08_massacre_witness =Witness
+obj_ep08_ghost_witness =Ghost
+obj_ep08_priests_body =Priest
+obj_ep08_broken_photo =Shattered
+obj_ep08_killer_residue =Memory Residue
+obj_ep08_cat_residue =Memory Residue
+obj_ep08_mansion_key =Key
+obj_ep08_ghost_groom=Groom
+obj_ep08_ghost_bestman=Best Man
+obj_ep08_ghost_bride=Bride
+obj_ep08_ghost_moh=Maid Of Honor
+obj_ep08_ghost_father=Father
+obj_ep08_ghost_bartender=Bartender
+obj_ep08_deduction=Find an Answer
+obj_ep08_hay_lift=Hay Bale Lift
+
+;===============================================================================
+; Episode 9 Object Names
+;===============================================================================
+
+obj_ep09_removewall_160=Weakened Ghost Wall
+obj_ep09_removewall_256=Weakened Ghost Wall
+obj_ep09_poem=Mysterious Poem
+obj_ep09_lantern=Oil Lantern
+obj_ep09_study1=Something Interesting
+obj_ep09_study2=Something of Interest
+obj_ep09_study3=Something Really Interesting
+obj_ep09_newspapers=Stack of Old Newpapers
+obj_ep09_map=Map of Salem
+obj_ep09_exhibits=Picture Board
+obj_ep09_trophyroom=Bell Killer's Trophy Room
+obj_ep09_floorseal=Ornate Carved Floor Seal
+obj_ep09_shelf =Weakened Storage Shelf
+
+;===============================================================================
+; Episode 10 Object Names
+;===============================================================================
+
+obj_ep10_baxter_badge=Baxter's Badge
+obj_ep10_killer_mask=Killer's Mask
+obj_ep10_gun=Ronan's Gun
+
+;===============================================================================
+; Episode 12 Objects
+;===============================================================================
+
+obj_Touch_Abigail =Touch Abigail
+obj_Touch_Abigail_Two =Touch Abigail
+
+;===============================================================================
+; Tech test interactions
+;===============================================================================
+
+vs2_soul_suck=Demon
+Paused=Paused
+obj_cat =Black Cat
+obj_raven =Black Raven
+obj_woman =Woman
+obj_man =Man
+obj_ledge =Ledge
+obj_cannon =Cannon
+obj_crane =Crane
+obj_train =Train
+obj_tank =Tank
+obj_controls =Controls
+
+HUDName_TouchDesc=
+HUDName_PeekDesc=
+
+;===============================================================================
+; Prototype Objects
+;===============================================================================
+
+obj_proto_block =Block
+obj_proto_wall =Wall
+
+meta_conversation =Conversation
+meta_clues =Clues
+
+;===============================================================================
+; Exploration Pickup Interactions
+;===============================================================================
+
+[Interaction_ObjectName]
+vs2_CarCrash =Old Weathered Tire
+vs2_AlleyMurder =Blood Stain
+vs2_GraffitiAlcove =Ghostly Graffiti
+vs2_BalconyFlag =Old Tattered Flag
+vs2_PierSuicide =Ghostly Photo
+vs2_HotelSuicide =Memorial Plague
+vs2_RectoryFire =Ghostly Table
+vs2_GiftShop =Jewelry Shop Sign
+vs2_ChurchEntrance =Ghostly Graffiti
+
+[SearchText]
+Search01=First Search test clue!
+Search02=2 Clue test two.
+This=This?
+That=That?
+None=
+
+;-------------------------------------------------------------------------------
+;Episode 2 Search Text
+;-------------------------------------------------------------------------------
+
+ep02_shell_casings=Killed by My Own Bullets
+ep02_broken_glass=In Pieces
+ep02_streetgun=My Backup Gun
+ep02_ronan=Overkill
+ep02_cigarette_butt=Last Cigarette
+ep02_gun=My Primary Gun
+ep02_dent=My Last Fight
+ep02_window=Shattered
+ep02_spirit_book=Spiritual
+ep02_files=Obscured
+ep02_travel_plans=Packing or Unpacking?
+ep02_sketches_table=Kid's Psychological Drawings?
+ep02_struggle=Signs of a Struggle
+
+;-------------------------------------------------------------------------------
+;Episode 3 Search Text
+;-------------------------------------------------------------------------------
+
+ep03_joy_priest_search =That's the girl
+
+;-------------------------------------------------------------------------------
+;Episode 4 Search Text
+;-------------------------------------------------------------------------------
+
+ep04_crimephoto=Killer's Symbol
+ep04_books=Bell Symbol Research
+ep04_bigboard=Victims
+ep04_map=Murder Locations
+ep04_telephone=New Message
+ep04_award=Promotion Commendation
+ep04_envelope=Ticket Out of Town
+ep04_terror=Terrors of 1692: Salem's Disgrace
+ep04_picture=To Serve and Protect
+ep04_trophy=Bragging
+ep04_latch=Hidden Lever
+
+;-------------------------------------------------------------------------------
+;Episode 5 Search Text
+;-------------------------------------------------------------------------------
+
+ep05_tape=Left Behind
+ep05_ground=Recent Footprints
+ep05_shovel=Why is This Here?
+ep05_bush=Hard to See
+ep05_rope_s=This rope seems familiar
+ep05_stone=Dislodged
+
+;-------------------------------------------------------------------------------
+;Episode 6 Search Text
+;-------------------------------------------------------------------------------
+
+ep06_Photo_Of_Boy=Young Boy on Crutches
+ep06_Motivational_Poster=Hanging in There
+ep06_Schedule=Visitations Severely Limited
+ep06_Mental_Book=Visitor
+ep06_Self_Help_Book=Advice
+ep06_Get_Well_Soon=A Get-Well Gift...but for Who?
+ep06_Receptionist_Influence=Receptionist Dummy Clue
+ep06_Bed =Flipped
+ep06_Crayons =Art Therapy
+ep06_deranged_drawing =Troubled
+
+;-------------------------------------------------------------------------------
+;Episode 7 Search Text
+;-------------------------------------------------------------------------------
+
+ep07_pillory=Shame
+ep07_scroll=Court Records
+ep07_barrel=Wine
+ep07_gavel=Judgment
+ep07_judgePainting=Judge
+ep07_notebook=List of the Accused
+ep07_anchor=Stuck in place
+ep07_shipTelegraph=Distress calls
+ep07_binnacle=Navigation
+ep07_cannon=Civil War
+ep07_shipsWheel=Any direction
+ep07_restorationScroll=Important message
+ep07_WitchTrialPainting=Persecution
+
+;-------------------------------------------------------------------------------
+;Episode 8 Search Text
+;-------------------------------------------------------------------------------
+
+ep08_bloody_symbol =Killer's Symbol
+ep08_broken_ground =Crushing Impact
+ep08_blood_smear =Dragging
+ep08_broken_glass =Shattered
+ep08_broken_statue =Brute Force
+ep08_statue_memory_residue =Heavy
+ep08_bodies =Bodies
+ep08_crime_scene =Crime Scene
+ep08_table =Thrown Aside
+ep08_decorations =Wedding
+ep08_broken_window =Thrown Against?
+ep08_broken_glass_massacre =Destroyed
+ep08_footprint =Escape Route
+ep08_bodyA =No Chance
+ep08_bodyB =Twisted
+ep08_bodyC =Overpowered
+ep08_broken_photo =Discarded
+ep08_paw_prints =Sneaking Around
+ep08_hissing_cat_residue =Spooked
+ep08_mansion_key =Judgment House Key
+
+;-------------------------------------------------------------------------------
+;Episode 9 Search Text
+;-------------------------------------------------------------------------------
+ep09_trophies=Personal Items
+ep09_map=Murderous Past
+ep09_exhibits=Victims and Murder Methods
+ep09_symbol=Who Drew This?
+ep09_cage=A Prison Inside A Prison
+ep09_bed=No Rest For The Wicked
+ep09_shackles=Bound
+ep09_candles=Extinguished Light
+
+;-------------------------------------------------------------------------------
+;Episode 10 Search Text
+;-------------------------------------------------------------------------------
+
+ep10_baxter_badge=Proof
+ep10_killer_mask=Stained
+
+
+;-------------------------------------------------------------------------------
+;Optional Search Text
+;-------------------------------------------------------------------------------
+
+ep03_joy_elevator_search =Going up?
+ep03_cat_scratch=Cat Scratches
+
+ep04_morgue_tools_optional=Autopsy Tools
+ep04_book_on_desk_optional=Bell Killer Debriefing Notes
+
+ep05_medkit=Antique medical kit 
+ep05_bottles=Fever remedies
+ep05_gramophone=Gramophone
+ep05_medjournals=Medical journals
+ep05_snakeoil=Various cure-alls
+ep05_bed=Disease ridden sickbed
+ep05_wall=Original Cemetery wall
+ep05_juliasgrave=""Julia O'Connor""
+ep05_gravestones=Decrepit gravestones
+ep05_amputationtools=Used amputation tools
+ep05_amputationbook=Dr. Trotter's findings
+
+ep06_Instruments =Instruments
+ep06_Convulsator =Konvulsator
+ep06_Specimens =Specimens
+ep06_Extraction =Extraction
+ep06_Sample_Flesh =Sample Flesh
+ep06_Sealed =Sealed
+ep06_bulletin_board =Bike For Sale
+ep06_torture_bed =Torture Bed
+ep06_electroshock =Electroshock
+ep06_maniac_ward =Maniac Ward
+ep06_doom_gate =Doom Gate		
+ep06_dream_journal =Dream Journal
+ep06_teenbeatz =Magazine
+ep06_full_restraint =Full Restraint
+ep06_drug_trial =Dr. Wright's patient files
+ep06_therapy_doll =Dementia doll therapy
+ep06_calming_puzzle =Calming Puzzle
+ep06_therapy_poetry =Therapy Poetry
+ep06_anatomy_lesson =Anatomy Lesson
+ep06_inner_demons =Inner Demons
+ep06_demon_warning =Demon Warning
+ep06_pain_therapy =Pain Therapy
+
+ep09_gavel=Trials were held in this room
+ep09_portrait=Hathorne presided over this courtroom
+ep09_sign=Sign indicating cellar holding cells
+
+;===============================================================================
+;Side Quest Text
+;===============================================================================
+
+;-------------------------------------------------------------------------------
+;The Missing Body
+;-------------------------------------------------------------------------------
+sq_ingrid_newspaper=Newspaper
+sq_ingrid_note=Note
+sq_ingrid_tools=Gardening Tools
+
+;-------------------------------------------------------------------------------
+;A Savior's Amnesia
+;-------------------------------------------------------------------------------
+sq_beach_memorial=Memorial
+sq_beach_newspaper=Newspaper
+sq_beach_bouquet=Bouquet
+sq_beach_picture=Framed Picture
+sq_beach_candles=Candles
+
+;-------------------------------------------------------------------------------
+;Carnage
+;-------------------------------------------------------------------------------
+sq_car_scotch=Scotch Whiskey
+sq_car_plate=License Plate
+sq_car_dead_man=Male Corpse
+sq_car_dead_woman=Female Corpse
+sq_car_receipt=Gas Station Receipt
+sq_car_rick=Vomiting man
+sq_car_brad=Brad
+sq_car_laura=Refueling Woman
+sq_car_light=Tail Light Fragment
+sq_car_can=Trash Can
+
+;-------------------------------------------------------------------------------
+;Wright And Wrong
+;-------------------------------------------------------------------------------
+sq_wrong_warning=Warning Notices
+sq_wrong_bottle=Suxamethonium Chloride

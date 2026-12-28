@@ -1,0 +1,463 @@
+[Objectives]
+MainObjectiveScreenPrefix=
+MainObjectivePrefix=
+ExtraObjectivePrefix=
+GameplayObjectivePrefix=
+SideObjectivePrefix=
+CluePrefix=New Clue
+vs2_deductstreet=How did I end up on the street?
+vs2_deductapartment=What happened here?
+
+ep06_deduct=Decipher the drawings
+ep06_museum_deduct=Find the museum connection
+ep07_deduct=Is this gala linked to the Bell Killer murders somehow?
+ep07_deducttwo=Do any of these artifacts relate to the Bell Killer case?
+ep08_deduct=What happened here?
+
+[ClueLogger]
+ClueNotFound=Clue not found
+
+[DeductProgress]
+InBetweenNumbers=of
+AfterNumbers=Clues
+
+[InfluenceQuestions]
+ep02_bystander=What would make her tell who she really saw?
+ep02_apt4a_cop=What would make him move the photo under the folder?
+ep03_joypriest=What would make her think about the Bell Killer?
+ep04_help=What would make him remember what he should be doing?
+ep06_receptionist=What would make the receptionist help Joy?
+ep08_priestwitness=What would make her think about why the killer murdered them?
+ep12_saveJoy=What can stop Abigail?
+
+ep02_sq_grace=What clue would jog her memory?
+ep02_sq_walter=What clue would jog his memory?
+
+ep03_sq_bride=What would remind her of her fiancé's ex?
+ep03_sq_groom=What would remind him of his ex?
+
+ep04_sq_cashier=What does he remember about the accident?
+
+ep06_sq_staff=What would make him think of Marvin?
+
+[SelfInfluenceQuestions]
+ep03_priestphoto=What clue that I found would give me more information about this?
+ep03_note=What clue would tell me where she's headed?
+ep04_noteagain=What would make her help me?
+ep05_rope=Where have I seen this before?
+ep06_galainvite=Where have I seen this stake before?
+ep08_key=Where have I seen this house before?
+ep10_execution=I should look at these clues again to find out where she took Joy.
+
+[ExamineQuestions]
+None=
+ep02_killer=What was the killer doing?
+ep02_bat=What happened with that bat?
+ep02_witness=What was the girl doing?
+ep02_window=What was he trying to do?
+ep04_stain=What caused that mark on the wall?
+ep04_invite=What is that?
+ep07_Stake_Examine=Wasn't something like this used in a Bell Killer murder?
+ep07_Dunking_Chair_Examine=Wasn't something like this used in a Bell Killer murder?
+ep07_Memory_Residue_Examine=What can I learn by observing this?
+ep05_Memory_Residue_Examine=What can I learn from observing this?
+ep08_BodyExamineQuestion=How exactly did Iris die?
+ep06_Twins_Examine_Question=What is Iris trying to communicate with this drawing?
+ep08_Memory_Residue_Massacre_Examine=What is Iris doing?
+ep08_Memory_Residue_Attic_Examine=What was the killer doing?
+ep09_Memory_Residue_Cellar_Judge =What was he doing?
+ep09_Memory_Residue_Cellar_Abigail =What was Abigail doing here?
+
+[PeekQuestions]
+None=
+ep02_notebook=What did he find out about my killer?
+ep04_alexander=Any new leads in my case? 
+ep04_computer=What did he update about the missing tenants?
+ep06_patient=Where is Iris being held?
+
+[TouchQuestions]
+None=
+ep02_photo=What is making those sounds?
+ep04_file=What is making those sounds?
+ep05_tree=What is making those sounds?
+ep07_Crushing_Stones_Touch=What is making those sounds?
+ep07_Divination_Crystal_Touch=What is making those sounds?
+ep07_Gallows_Touch=What is making those sounds?
+ep08_priest=What is making those sounds?
+Ep08_Mansion_Key=What is making those sounds?
+
+;=====================================================================================
+; Deduce Volume Floating Question text- Also appears in Deduce minigame
+;=====================================================================================
+[DeductQuestion]
+DeductEmpty=?
+
+TestSceneQ1=Which soda tastes better?
+TestSceneQ2=Why would Ronan care?
+
+;Episode 2 Question
+ep02_what=Let me put this together to find a lead.
+ep02_deduct_what_cops=Are there any leads here?
+ep02_deduct_where_go=Where do I go from here?
+ep02_deduct_why_here=Why was the killer here?
+ep02_deduct_what_looking=Why was the killer here?
+ep02_deduct_where_witness=Where did the girl go?
+
+; Episode 5 Questions
+ep05_river_deduct=Is this really a Bell Killer Case?
+ep05_river_deduct2=Where was the girl killed?
+
+; Episode 6 Questions
+ep06_receptionist_deduct=What would make the receptionist help Joy? 
+ep06_iris_room_deduct=How can I learn what Iris knows?
+ep06_museum_deduct=What's the Museum's connection to the killings?
+
+; Episode 7 Questions
+ep07_what=Did Witch executions inspire the Bell Killer?
+ep07_why=Do any of these artifacts relate to the Bell Killer case?
+ep07_who=What suspicious behavior has Baxter exhibited during this case?
+ep07_where=What proves this?
+
+; Episode 8 Questions
+ep08_Courtyard_Deduct=Can I Find My Killer's Trail Here?
+ep08_Rectory_Deduct_01=What happened here?
+ep08_Rectory_Deduct_02=Why kill all these people?
+ep08_Attic_Deduct_01=What did the killer do up here?
+ep08_Attic_Deduct_02=Where is Baxter now?
+
+; Episode 9 Questions
+ep09_killer_deduct_q=What happened down here?
+ep09_radio_deduct_q=Where would Abigail take Joy?
+
+; Side Quest Questions
+sq_inquarry_deduct=What happened to the murdered girl's body?
+sq_beach_deduct=How did the lady on the beach die?
+sq_car_deduct=Is there a witness who saw who was driving?
+sq_ex_deduct=Did he cheat on her?
+sq_wrong_deduct=Which is the best lead to pursue?
+
+;=====================================================================================
+; MiniGame Question Help text
+;=====================================================================================
+[QuestionHelp]
+TestSceneQ1=It's Soda!!!!!
+TestSceneQ2=Because he's dead.
+None=
+hint_default=Must not have the right clue yet.
+
+; Side Quest Question Help
+sq_walter_influence=No, it needs to be related to that dead girl.
+sq_grace_influence=No, it needs to be related to that dead girl.
+sq_ingrid_deduct=Need to know what the order of events are that led to her death.
+sq_male_lover_influence=Nah, it needs to be something severe about his former girlfriend.
+sq_female_lover_influence=Nah, it needs to be something severe about his former girlfriend.
+sq_monohansett_deduct=No, that doesn't tell me how she died.
+sq_lovers_deduct=The order of events are important.
+sq_carnage_deduct=No, that's evidence of an accident, but not a lead I can follow.
+sq_witness_influence=Hmmm...maybe it was a sound?
+
+
+; Episode 2 Question help
+ep02_hint_what_cops=Need a clue about my killer.
+ep02_hint_where_go=Need to think about my next step.
+ep02_hint_why_here=Need a clue about the killer’s reason for coming here.
+ep02_hint_what_looking=Need a clue about what the killer was doing up here.
+ep02_hint_where_witness=Need a clue about the witness.
+
+ep02_bat=IF YOU SEE THIS; IT IS A BUG.
+ep02_killer=No, that doesn't look like what he's doing.
+ep02_notebook=Nah. I need information about my murder.
+ep02_photo=Hmm...where could she have gone?
+ep02_window=IF YOU SEE THIS; IT IS A BUG.
+ep02_witness=Her body language is saying something else.
+ep02_street_witness_influence=That won't help. Maybe I can jog her memory with something she remembers.
+ep02_broyles_influence=No...that won't make him pick up the folder.
+
+; Episode 3 Question Help
+ep03_joy_priest_reexamine=That's not about the church.
+ep03_joy_possession_influence=Something she saw might work better.
+ep03_end_reexamine=That's not right. Needs to include info about a location.
+
+; Episode 4 Question help
+ep04_alexander=No, that doesn't give me new information about my case.
+ep04_sacco_influence=No...hmmm...was there something he was asked to do?
+ep04_computer=No, that doesn't seem like it was recently updated.
+ep04_file=That sound seemed like it came from a camera.
+ep04_invite=IF YOU SEE THIS; IT IS A BUG.
+ep04_stain=No, that's not it. What around these marks are similar to it?
+ep04_end_reexamine=Let's see...I need to find a clue I could have misinterpreted.
+
+; Episode 5 Question help
+;ep05_deduct_river=What did the cops miss during their investigation?
+
+ep05_Memory_Residue_Examine=That definitely doesn't appear to be what I'm seeing.
+ep05_rope_reexamine=Hmm...was something like this used before in a Bell Killer crime?
+ep05_tree=No, that sound seems more violent.
+
+; Episode 6 Question help
+ep06_receptionist_influence=It must be something really important to her.
+ep06_deduct_iris_room=Iris spent a lot of time drawing.
+ep06_museum_deduct=No, need a clue about how the museum connects to all this.
+ep06_end_reexamine=Is there a clue with an image of a stake?
+
+ep06_patient=That doesn't tell me where Iris is.
+ep06_Twins_Examine_Question=I need to look closer at the details of the drawing.
+
+; Episode 7 Question help
+ep07_what_Help=Need a clue about the connection to the girls.
+ep07_why_Help=Need a clue about why he kills victims like witches.
+ep07_who_Help=Need a clue about what suspicious behavior Baxter has been exhibiting. 
+ep07_where_Help=Need a clue about where in the Museum I need to search.
+
+ep07_crushing_stones_touch=Something more conclusive is what I must need.
+ep07_Divination_Crystal_Touch=Need to find something mystic.
+ep07_Dunking_Chair_Examine=Nah...that wasn't part of a murder using something like this.
+ep07_gallows_touch=Sounds kinda like something swinging open.
+ep07_Memory_Residue_Examine=IF YOU SEE THIS; IT IS A BUG.
+ep07_Stake_Examine=No, that wouldn't apply to this contraption.
+
+; Episode 8 Question help
+ep08_rectory_need_clue=Must not have the right clue yet.
+ep08_rectory_fail_hint=Need a clue about Baxter being at the church.
+ep08_rectory_fail_hint_02=Need a clue about why he killed more than his target.
+ep08_attic_fail_hint=That's not something the killer did up here.
+
+ep08_BodyExamineQuestion=That doesn't seem like part of her death.
+ep08_mansion_key=No, it seemed more important than that.
+ep08_Memory_Residue_Attic_Examine=That's not what it looks like he was doing.
+ep08_Memory_Residue_Massacre_Examine=This seems like it was a frantic moment.
+ep08_priest=Hmm, sounds like something breaking.
+ep08_watch=IF YOU SEE THIS; IT IS A BUG.
+ep08_witness_influence=Probably need something related to why the attack happened.
+ep08_key_reexamine=No...it needs to be a clue about a house.
+
+
+; Episode 9 Question help
+ep09_Memory_Residue_Cellar_Abigail=No, she seems rather distressed.
+ep09_Memory_Residue_Cellar_Judge=Let me think about this again...his body language is imposing.
+ep09_abigail_imprisoned_deduct=No, that doesn't seem significant enough.
+ep09_museum_deduct=Need clues about a location that's important to Abigail and why.
+
+; Episode 12 Question Help
+ep12_joy_influence=That won't help...I need something to use against Abigail.
+
+[AnswerMessage]
+
+ep08_Courtyard_Deduce=The Bell Killer caught up to Iris.
+ep08_Rectory_Deduce=The Bell Killer was after Iris and broke his pattern by killing those who got in his way.
+ep08_Attic_Deduce=The Killer was there for Joy, but took out Iris instead. (The cat might know more.)
+
+;=====================================================================================
+; Interrogate text
+;=====================================================================================
+[Interrogate]
+proto_interrogate_01 =<Font Face='$ControllerFont' Color='#ffffff'>A</Font> Get Angry
+proto_interrogate_02 =<Font Face='$ControllerFont' Color='#ffffff'>B</Font> Get Happy
+proto_interrogate_03 =<Font Face='$ControllerFont' Color='#ffffff'>X</Font> Get Sad
+proto_interrogate_04 =<Font Face='$ControllerFont' Color='#ffffff'>Y</Font> Get Even
+
+
+;=========== EPISODE 1 ABIGAIL INTERROGATE ===============
+
+ep01_gifts=What do you mean by "gifts"?
+ep01_trapped=How could I get trapped here?
+ep01_passthrough=Why can't I pass through everything?
+ep01_others=Who are these "others"?
+ep01_myownfuture=How could I rob my own future?
+
+
+
+;=========================================================
+
+
+ep02_nathan=Nathan
+
+ep03_JoyKillID=Do you know the killer?
+ep03_JoyApt=Why were you at the apartment tonight?
+ep03_JoyMotive=Why would the killer be looking for you?
+ep03_JoyMother=Looking for your mom?
+ep03_JoyRespectable=What do you mean by "respectable living"?
+ep03_JoyMomsLocation=Where's your mom?
+ep03_JoyLiveThere=Why don't you live there?
+ep03_JoyProtection=You're not safe alone.
+
+ep08_Baxter=Baxter
+ep08_Rex_name=Rex's Name
+ep08_Gun=Gun
+ep08_Iris=Iris
+ep08_Ghosts=Ghosts
+
+ep09_BaxterWho =Who killed you?
+ep09_BaxterHere =What were you doing here?
+ep09_BaxterKiller =Where's the killer?
+ep09_BaxterJoy =Do you know Joy?
+ep09_BaxterCassandra =Where's Cassandra?
+
+ep10_Rose =Rose
+ep10_Iris =Iris
+ep10_Sophia =Sophia
+ep10_Baxter =Baxter
+
+ep12_My_Killer =Did you use Rex to kill me?
+ep12_My_Death =Why did you kill me?
+ep12_Baxter =Why kill Baxter?
+ep12_Rex_Impossible =How can Rex be the killer?
+
+;==============OPTIONAL INTERROGATES==============
+
+;Apartment
+sq_turner_option_1=Enjoy scaring kids?
+sq_turner_option_2=Why are you in a closet?
+
+sq_oneil_option_1=Electrocution or slit wrists?
+sq_oneil_option_2=Why did you do this?
+
+;Church
+sq_norman_option_1=That can't smell good.
+sq_norman_option_2=Did she find that creepy?
+
+;Police Station
+sq_klempa_option_1=What happened?
+sq_klempa_option_2=Why watch this?
+
+;Graveyard
+sq_wickens_option_1=Whoa...calm down.
+sq_wickens_option_2=Ever heard of a shovel?
+
+sq_shaw_option_1=What are you doing?
+sq_shaw_option_2=Maybe I can help?
+
+sq_golazo_option_1=You okay?
+sq_golazo_option_2=You're a bit jumpy?
+
+sq_mower_option_1=You can help me.
+sq_mower_option_2=Are you hiding?
+
+sq_linden_option_1=Quiet place to study.
+sq_linden_option_2=Field trip gone wrong?
+
+sq_pimperloo_option_1=Hey, old man...
+sq_pimperloo_option_2=Looks uncomfortable.
+
+sq_razor_option_1=Leave her alone.
+sq_razor_option_2=You got a problem?
+
+sq_mfurst_option_1=Who's the hero?
+sq_mfurst_option_2=What's all this crap?
+
+sq_rfurst_option_1=This is just wrong.
+sq_rfurst_option_2=You deserved this.
+
+sq_knippa_option_1=What was this place?
+sq_knippa_option_2=Why are the people sick?
+
+sq_trotter_option_1=Nothing like a good book.
+sq_trotter_option_2=Whose hand is that?
+
+;Salem
+sq_baker_option_1=Find a way to move on.
+sq_baker_option_2=You’ll never escape...
+
+sq_finegan_option_1=On the clock?
+sq_finegan_option_2=You look guilty.
+
+[DeductText]
+;[This is the floating blue text in the middle of the room]
+None=
+Ded01=Deduct #1
+Ded02=2nd Volume
+ep02_street_deduct=I need to find a lead here
+ep02_apartment_deduct=Why was the killer here?
+ep03_nave_deduct=I need to figure out where the witness is
+ep03_attic_deduct=I need to figure out what the witness knows
+ep04_deduct=Need to find the witness's mother's book
+ep04_warroom_deduct=Should see if there are any new leads in my murder case
+ep05_deduct=Need to determine if there is a link to the Bell Killer murders here
+ep05_deduct_lakeshore=Figure out what Sophia is trying to tell me
+ep06_lobby_deduct=What would make the receptionist help Joy?
+ep06_deduct=Determine what Iris knows about the Bell Killer
+ep06_museum_deduct=Need to determine the link between the museum gala and the killings
+ep07_deduct_Replica=Is this gala linked to the Bell Killer murders somehow?
+ep07_deduct_Restoration=Do any of these artifacts relate to the Bell Killer case?
+ep08_deduct_courtyard=Can I find my killer's trail here?
+ep08_deduct_rectory=Can I find my killer's trail here?
+ep08_deduct_attic=What did the killer do up here?
+ep09_deduct_trophy=Scour this room for information about the Bell Killer
+ep09_deduct_cells=What happened down here?
+ep09_deduct_radio=Where would Abigail take Joy?
+sq_inquarry_floating_text=What do they know about the murder of the girl in the laundry room?
+sq_beach_floating_text=How did the lady on the beach die?
+sq_car_floating_text=What happened the night of the car crash?
+sq_ex_floating_text=Did the man start seeing his fiancé while his ex-girlfriend was alive?
+sq_wrong_floating_text=Which line of evidence leads to the truth?
+
+
+[KismetText]
+TestText01=Text #1!!!!
+TestText02=2 Too Two
+
+; Salem_hub_script
+Salem_sub1=Who was driving?
+
+; Episode 2
+ep02_main1=<Strings:Investigation.DeductText.ep02_street_deduct>
+ep02_sub1=<Strings:Investigation.DeductQuestion.ep02_deduct_what_cops>
+ep02_sub2=<Strings:Investigation.DeductQuestion.ep02_deduct_where_go>
+ep02_main2=<Strings:Investigation.DeductText.ep02_apartment_deduct>
+ep02_sub3=<Strings:Investigation.DeductQuestion.ep02_deduct_what_looking>
+ep02_sub4=<Strings:Investigation.DeductQuestion.ep02_deduct_where_witness>
+
+; Episode 3
+ep03_main1=<Strings:Investigation.DeductText.ep03_nave_deduct>
+ep03_main2=<Strings:Investigation.DeductText.ep03_attic_deduct>
+
+; Episode 4
+ep04_main1=Where is the journal?
+ep04_sub1=Did Baxter have it?
+ep04_sub2=Where would he hide it?
+
+; Episode 5
+ep05_deduct_rope=<Strings:Investigation.DeductText.ep05_deduct>
+ep05_deduct_tree=<Strings:Investigation.DeductText.ep05_deduct_lakeshore>
+
+; Episode 6
+ep06_receptionist=<Strings:Investigation.DeductText.ep06_lobby_deduct>
+
+; Episode 7
+ep07_sub1=Where have I seen these before?
+ep07_sub2=What do the murders have in common?
+
+; Episode 8
+ep08_courtyard1=<Strings:Investigation.DeductText.ep08_deduct_courtyard>
+ep08_rectory1=<Strings:Investigation.DeductText.ep08_deduct_rectory>
+ep08_attic1=<Strings:Investigation.DeductText.ep08_deduct_attic>
+
+; Episode 9
+ep09_deduct1=<Strings:Investigation.DeductText.ep09_deduct_trophy>
+
+; NPC Camera Proto Text
+arno=Adrienne Arno
+baker=Sarah Baker
+champagne=Brad Champagne
+dambly=Katy D'ambly
+eisner=Ingrid Eisner
+fleck=Paul Fleck
+golazo=Gary Golazo
+grantham=Adam Grantham
+kruger=Kester Kruger
+linden=Drake Linden
+mower=Missy Mower
+mulcahy=Julie Mulcahy
+norman=Tim Norman
+oneil=Nick O'Neil
+peabody=Heaven Peabody
+pimperloo=Bruce Pimperloo
+razor=Mick Razor
+shaw=Melodie Shaw
+smithhobbes=Calvin Smith/Jacob Hobbes
+turner=Brian Turner
+wickens=Dana Wickens
+
+; Episode 12
+ep12_main1=How Can I Save Joy?
+ep12_main2=How can I stop Abigail?
